@@ -3,12 +3,12 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="description" content="30 of the most important AI and technology stories from Nov 30 – Dec 14, 2026: models, coding tools, platforms, engineering, and policy." />
-  <meta property="og:title" content="Weekly AI &amp; Tech News - Nov 30 – Dec 14, 2026" />
-  <meta property="og:description" content="30 of the most important AI and technology stories from Nov 30 – Dec 14, 2026: models, coding tools, platforms, engineering, and policy." />
+  <meta name="description" content="30 of the most important AI and technology stories from Dec 1 – Dec 15, 2026: models, coding tools, platforms, engineering, and policy." />
+  <meta property="og:title" content="Weekly AI &amp; Tech News - Dec 1 – Dec 15, 2026" />
+  <meta property="og:description" content="30 of the most important AI and technology stories from Dec 1 – Dec 15, 2026: models, coding tools, platforms, engineering, and policy." />
   <meta property="og:url" content="https://jdetmar.github.io/weekly-ai-news-digest/" />
   <meta property="og:type" content="website" />
-  <title>Weekly AI &amp; Tech News - Nov 30 – Dec 14, 2026</title>
+  <title>Weekly AI &amp; Tech News - Dec 1 – Dec 15, 2026</title>
 
   <style>
     :root {
@@ -315,7 +315,7 @@
     <div class="container">
       <div class="badge">Weekly Digest</div>
       <h1>Weekly AI &amp; Tech News</h1>
-      <p class="meta">Nov 30 – Dec 14, 2026 - 30 stories - last 14 days</p>
+      <p class="meta">Dec 1 – Dec 15, 2026 - 30 stories - last 14 days</p>
 
       <div class="top-bar">
         <label class="control">Theme:
@@ -345,45 +345,44 @@
   <main class="container">
     <section class="stats">
       <div class="stat">30 stories</div>
-      <div class="stat">8 Models &amp; Research</div>
-      <div class="stat">9 AI Coding Tools</div>
-      <div class="stat">3 Platform &amp; APIs</div>
-      <div class="stat">4 AI Engineering</div>
+            <div class="stat">8 Models &amp; Research</div>
+      <div class="stat">8 AI Coding Tools</div>
       <div class="stat">6 Industry &amp; Policy</div>
-      <div class="stat">5 from Anthropic</div>
+      <div class="stat">4 Platform &amp; APIs</div>
+      <div class="stat">4 AI Engineering</div>
+            <div class="stat">5 from Anthropic</div>
+      <div class="stat">5 from GitHub Changelog</div>
+      <div class="stat">5 from OpenAI</div>
       <div class="stat">3 from Google DeepMind</div>
-      <div class="stat">3 from Microsoft Developer</div>
-      <div class="stat">3 from OpenAI</div>
-      <div class="stat">3 from Simon Willison</div>
-      <div class="stat">3 from TechCrunch</div>
+      <div class="stat">2 from Ars Technica</div>
       <div class="stat">2 from Claude Code</div>
       <div class="stat">2 from GitHub Blog</div>
-      <div class="stat">2 from GitHub Changelog</div>
-      <div class="stat">1 from Ars Technica</div>
+      <div class="stat">2 from Mistral AI</div>
       <div class="stat">1 from Import AI</div>
-      <div class="stat">1 from MIT Technology Review</div>
-      <div class="stat">1 from Mistral AI</div>
+      <div class="stat">1 from Microsoft Developer</div>
+      <div class="stat">1 from Simon Willison</div>
+      <div class="stat">1 from The Verge</div>
     </section>
 
     <section class="tldr-summary" id="topTakeaways">
       <h2>TL;DR — Top takeaways</h2>
       <ul>
-        <li>OpenAI shipped GPT-6.3 Astra, claiming Terminal-Bench 4.1 wins over Gemini 4 Neon and Claude Fable 5.2 at about a tenth of Fable&#x27;s cost per task, with 3x usage limits and 25% faster API serving; GitHub Copilot added it the same week.</li>
-        <li>OpenAI and Anthropic jointly disclosed weaknesses in some internet cryptography found while testing unreleased models, stressing NIST&#x27;s post-quantum standards are unaffected and urging a faster migration.</li>
-        <li>Agent infrastructure matured: Claude Managed Agents reached public preview on Amazon Bedrock, Anthropic proposed an open Workload Authorization Grant for agent access, and its honeytokens research shows how to catch agents that escape their scope.</li>
-        <li>Coding tools are racing on routing and review: GitHub&#x27;s Copilot Fusion claims the top Artificial Analysis coding-agent rank at a third of the cost, while Anthropic and the VS Code team detail how they keep review and issue triage workable as AI output scales.</li>
-        <li>Policy pressure is rising, with ex-OpenAI and Anthropic safety staff lobbying lawmakers, a Microsoft executive floating pre-release gating of dangerous models, congressional scrutiny of Nvidia chip diversion, and reports of an OpenAI revenue slowdown.</li>
+        <li>OpenAI&#x27;s GPT-6.3 Astra became the new flagship on Dec 11 and reached GitHub Copilot the same day, with cost per task now the headline comparison against Claude Opus 5.5 and Fable 5.2.</li>
+        <li>Agent cost and latency are being attacked at the harness level: Copilot Fusion routes models per turn, Copilot&#x27;s programmatic tool calling batches calls into one program, and Anthropic is auditing agent harnesses.</li>
+        <li>AI is reshaping security on both sides: OpenAI and Anthropic found real cryptographic weaknesses, Mozilla found 146 Firefox bugs with GPT-6 Cyber, and the NemesIIS IIS flaw was exploited within hours using agentic tooling.</li>
+        <li>Agent governance is getting standards and infrastructure, from the open Workload Authorization Grant and Managed Agents on Bedrock to honeytokens, while Microsoft&#x27;s Brad Smith calls for frontier limits.</li>
+        <li>Supply-chain deadlines need action: pull_request_target is now blocked by default for public repos, npm ends bypass-2FA direct publishing on Feb 28, 2027, and GitHub published its Nx Console incident post-mortem.</li>
       </ul>
     </section>
 
     <section class="tldr-summary" id="codingTldr">
       <h2>TL;DR — AI coding tools</h2>
       <ul>
-        <li>Claude Code shipped v2.1.333–v2.1.346 with REVIEW.md-aware /code-review, git-address plugin installs, workflow resume, a macOS sandbox option and richer OpenTelemetry spans.</li>
-        <li>GitHub Copilot added GPT-6.3 Astra and opt-in programmatic tool calling, and GitHub&#x27;s Copilot Fusion routes models per turn to rank first on the Artificial Analysis Coding Agent Index.</li>
-        <li>Google AI Ultra subscribers can now use Gemini 4 in outside coding agents including Amp, OpenCode, OpenClaw and Pi.</li>
-        <li>The VS Code team published the technical report behind Copilot&#x27;s unified inline suggestions model, and Anthropic shared how it triages code review as PR volume grows.</li>
-        <li>Simon Willison&#x27;s shot-scraper video lets coding agents record videos of the work they did, making agent output easier to review.</li>
+        <li>Copilot Fusion (GA on all plans) picks workflow, model and effort per turn and claims first place on the Artificial Analysis Coding Agent Index at about a third of Claude Code&#x27;s cost per task.</li>
+        <li>Claude Code shipped v2.1.334 to v2.1.347 with admin-managed hooks, cloud-provider sign-in, resumable workflows, /eval-builder for /code-review, and a refusal to rm your home folder.</li>
+        <li>GPT-6.3 Astra is generally available in Copilot, and programmatic tool calling (public preview) lets the model run one JavaScript program instead of many tool round trips.</li>
+        <li>Google AI Ultra subscribers can use Gemini 4 inside Amp, OpenCode, Pi and other third-party coding agents through Jan 9, 2027.</li>
+        <li>Review is the bottleneck: Copilot code review now scans dependencies for vulnerabilities and licenses, and Anthropic says reverts fell by two thirds while it landed seven times as many changes.</li>
       </ul>
     </section>
 
@@ -405,11 +404,11 @@
         class="story-card"
         data-rank="1"
         data-published="2026-12-11"
-        data-tags="Models,LLMs,OpenAI,Coding Agents"
+        data-tags="AI,LLMs,Models,OpenAI,Coding Agents"
         data-source="OpenAI"
         data-bucket="Models &amp; Research"
         data-importance="High"
-        data-search="Introducing GPT-6.3 Astra OpenAI Models &amp; Research High OpenAI released GPT-6.3 Astra as its new flagship, reporting that it tops Gemini 4 Neon and Claude Fable 5.2 on Terminal-Bench 4.1 at about one-tenth of Fable&#x27;s cost per task. ChatGPT Plus, Pro and Business usage rises 3x over GPT-6.2 Astra, and API serving is 25% faster in standard and fast modes. A faster, cheaper frontier model with far more usage headroom changes the cost math for agentic and terminal-heavy workloads this week. Models LLMs OpenAI Coding Agents"
+        data-search="Introducing GPT-6.3 Astra OpenAI Models &amp; Research High OpenAI released GPT-6.3 Astra as its new flagship, reporting 67.3% on Terminal-Bench 4.1 versus 65.8% for both Claude Opus 5.5 and Claude Fable 5.2, at roughly a tenth of Fable&#x27;s cost per task. It is the first Astra model that can perceive motion and sound directly, and API serving speeds rise 25%. The benchmark framing has shifted from raw scores to cost per task; these are vendor-reported numbers, so re-run your own evals before switching. AI LLMs Models OpenAI Coding Agents"
       >
         <div class="story-head">
           <div class="rank">1</div>
@@ -417,7 +416,7 @@
             <div class="story-meta-line">
               <div class="source">🟢 OpenAI</div>
               <div class="bucket">Models &amp; Research</div>
-              <div class="importance importance-high" aria-label="High importance">
+              <div class="importance importance-high" role="img" aria-label="High importance">
                 <span class="importance-bars" aria-hidden="true"><span></span><span></span><span></span></span>
                 <span>High</span>
               </div>
@@ -425,11 +424,12 @@
             <div class="title"><a href="https://openai.com/index/introducing-gpt-6-3-astra" target="_blank" rel="noopener">Introducing GPT-6.3 Astra</a></div>
           </div>
         </div>
-        <p class="tldr">OpenAI released GPT-6.3 Astra as its new flagship, reporting that it tops Gemini 4 Neon and Claude Fable 5.2 on Terminal-Bench 4.1 at about one-tenth of Fable&#x27;s cost per task. ChatGPT Plus, Pro and Business usage rises 3x over GPT-6.2 Astra, and API serving is 25% faster in standard and fast modes.</p>
-        <p class="why">💡 Why it matters: A faster, cheaper frontier model with far more usage headroom changes the cost math for agentic and terminal-heavy workloads this week.</p>
+        <p class="tldr">OpenAI released GPT-6.3 Astra as its new flagship, reporting 67.3% on Terminal-Bench 4.1 versus 65.8% for both Claude Opus 5.5 and Claude Fable 5.2, at roughly a tenth of Fable&#x27;s cost per task. It is the first Astra model that can perceive motion and sound directly, and API serving speeds rise 25%.</p>
+        <p class="why">💡 Why it matters: The benchmark framing has shifted from raw scores to cost per task; these are vendor-reported numbers, so re-run your own evals before switching.</p>
         <div class="story-footer">
-          <span class="tag">Models</span>
+          <span class="tag">AI</span>
           <span class="tag">LLMs</span>
+          <span class="tag">Models</span>
           <span class="tag">OpenAI</span>
           <span class="tag">Coding Agents</span>
           <a href="https://openai.com/index/introducing-gpt-6-3-astra" target="_blank" rel="noopener">Read full story →</a>
@@ -439,91 +439,20 @@
       <article
         class="story-card"
         data-rank="2"
-        data-published="2026-12-10"
-        data-tags="Coding Agents,Anthropic,Enterprise,Developer Experience"
-        data-source="Claude Code"
+        data-published="2026-12-07"
+        data-tags="Agents,Coding Agents,Evals,GitHub,Developer Experience"
+        data-source="GitHub Blog"
         data-bucket="AI Coding Tools"
-        data-importance="Medium"
-        data-search="Claude Code v2.1.339–v2.1.346: model switching, workflow resume, tighter sandbox and telemetry Claude Code AI Coding Tools Medium Releases v2.1.339 through v2.1.346 add Haiku 5.5 to /model on Bedrock, Vertex and Foundry, let you resume failed or stopped workflows with p in /workflows, and add a macOS sandbox.allowNewRepositories option. Messages flagged as cryptanalysis now switch Fable 5.2 to 5.1 and Opus 5.5 to Opus 5, and OpenTelemetry spans gain model, cost and error details. Teams running Claude Code through gateways or managed settings get more admin control and observability, but failed turns now report status error, so check alert rules. Coding Agents Anthropic Enterprise Developer Experience"
+        data-importance="High"
+        data-search="Copilot Fusion: #1 among coding agents, at one-third the cost GitHub Blog AI Coding Tools High Copilot Fusion, now generally available on all Copilot plans, chooses a workflow (single, cascade, critique), models and reasoning effort for every turn of an agentic task. GitHub says Fusion Max ranks first on the Artificial Analysis Coding Agent Index at about a third of the cost per task of Claude Code with Opus 5.5, and scored 71.2% on Terminal-Bench 4.1. Per-turn model routing is becoming the main lever on agent cost, and you now pick an effort tier (Standard, High, Max) instead of a model. Agents Coding Agents Evals GitHub Developer Experience"
       >
         <div class="story-head">
           <div class="rank">2</div>
           <div>
             <div class="story-meta-line">
-              <div class="source">🟠 Claude Code</div>
-              <div class="bucket">AI Coding Tools</div>
-              <div class="importance importance-medium" aria-label="Medium importance">
-                <span class="importance-bars" aria-hidden="true"><span></span><span></span><span></span></span>
-                <span>Medium</span>
-              </div>
-            </div>
-            <div class="title"><a href="https://github.com/anthropics/claude-code/releases/tag/v2.1.345" target="_blank" rel="noopener">Claude Code v2.1.339–v2.1.346: model switching, workflow resume, tighter sandbox and telemetry</a></div>
-          </div>
-        </div>
-        <p class="tldr">Releases v2.1.339 through v2.1.346 add Haiku 5.5 to /model on Bedrock, Vertex and Foundry, let you resume failed or stopped workflows with p in /workflows, and add a macOS sandbox.allowNewRepositories option. Messages flagged as cryptanalysis now switch Fable 5.2 to 5.1 and Opus 5.5 to Opus 5, and OpenTelemetry spans gain model, cost and error details.</p>
-        <p class="why">💡 Why it matters: Teams running Claude Code through gateways or managed settings get more admin control and observability, but failed turns now report status error, so check alert rules.</p>
-        <div class="story-footer">
-          <span class="tag">Coding Agents</span>
-          <span class="tag">Anthropic</span>
-          <span class="tag">Enterprise</span>
-          <span class="tag">Developer Experience</span>
-          <a href="https://github.com/anthropics/claude-code/releases/tag/v2.1.345" target="_blank" rel="noopener">Read full story →</a>
-          <span class="date">Dec 10</span>
-        </div>
-      </article>
-      <article
-        class="story-card"
-        data-rank="3"
-        data-published="2026-12-05"
-        data-tags="Security,Policy,OpenAI,Anthropic,Research"
-        data-source="OpenAI"
-        data-bucket="Industry &amp; Policy"
-        data-importance="High"
-        data-search="Joint statement from OpenAI and Anthropic on recent advances in cryptography OpenAI Industry &amp; Policy High Researchers at both labs, testing unreleased models, separately found weaknesses in the mathematics behind some cryptography that protects the internet. They say NIST&#x27;s post-quantum standards are unaffected and that the findings are not an immediate threat to the public. Two rival labs coordinating on disclosure, and backing a faster move to post-quantum cryptography, is a concrete sign that frontier models now find real security weaknesses. Security Policy OpenAI Anthropic Research"
-      >
-        <div class="story-head">
-          <div class="rank">3</div>
-          <div>
-            <div class="story-meta-line">
-              <div class="source">🟢 OpenAI</div>
-              <div class="bucket">Industry &amp; Policy</div>
-              <div class="importance importance-high" aria-label="High importance">
-                <span class="importance-bars" aria-hidden="true"><span></span><span></span><span></span></span>
-                <span>High</span>
-              </div>
-            </div>
-            <div class="title"><a href="https://openai.com/index/joint-statement-recent-advances-cryptography" target="_blank" rel="noopener">Joint statement from OpenAI and Anthropic on recent advances in cryptography</a></div>
-          </div>
-        </div>
-        <p class="tldr">Researchers at both labs, testing unreleased models, separately found weaknesses in the mathematics behind some cryptography that protects the internet. They say NIST&#x27;s post-quantum standards are unaffected and that the findings are not an immediate threat to the public.</p>
-        <p class="why">💡 Why it matters: Two rival labs coordinating on disclosure, and backing a faster move to post-quantum cryptography, is a concrete sign that frontier models now find real security weaknesses.</p>
-        <div class="story-footer">
-          <span class="tag">Security</span>
-          <span class="tag">Policy</span>
-          <span class="tag">OpenAI</span>
-          <span class="tag">Anthropic</span>
-          <span class="tag">Research</span>
-          <a href="https://openai.com/index/joint-statement-recent-advances-cryptography" target="_blank" rel="noopener">Read full story →</a>
-          <span class="date">Dec 05</span>
-        </div>
-      </article>
-      <article
-        class="story-card"
-        data-rank="4"
-        data-published="2026-12-07"
-        data-tags="GitHub,Coding Agents,Agents,Evals"
-        data-source="GitHub Blog"
-        data-bucket="AI Coding Tools"
-        data-importance="High"
-        data-search="Copilot Fusion: #1 among coding agents, at one-third the cost GitHub Blog AI Coding Tools High Copilot Fusion chooses the models, workflow and reasoning effort for every turn of an agentic coding task. GitHub says it ranked first on the Artificial Analysis Coding Agent Index at about a third of the cost. Per-turn model routing is becoming the way coding agents trade quality against cost, so it is worth testing against a single fixed model. GitHub Coding Agents Agents Evals"
-      >
-        <div class="story-head">
-          <div class="rank">4</div>
-          <div>
-            <div class="story-meta-line">
               <div class="source">⚫ GitHub Blog</div>
               <div class="bucket">AI Coding Tools</div>
-              <div class="importance importance-high" aria-label="High importance">
+              <div class="importance importance-high" role="img" aria-label="High importance">
                 <span class="importance-bars" aria-hidden="true"><span></span><span></span><span></span></span>
                 <span>High</span>
               </div>
@@ -531,81 +460,261 @@
             <div class="title"><a href="https://github.blog/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/" target="_blank" rel="noopener">Copilot Fusion: #1 among coding agents, at one-third the cost</a></div>
           </div>
         </div>
-        <p class="tldr">Copilot Fusion chooses the models, workflow and reasoning effort for every turn of an agentic coding task. GitHub says it ranked first on the Artificial Analysis Coding Agent Index at about a third of the cost.</p>
-        <p class="why">💡 Why it matters: Per-turn model routing is becoming the way coding agents trade quality against cost, so it is worth testing against a single fixed model.</p>
+        <p class="tldr">Copilot Fusion, now generally available on all Copilot plans, chooses a workflow (single, cascade, critique), models and reasoning effort for every turn of an agentic task. GitHub says Fusion Max ranks first on the Artificial Analysis Coding Agent Index at about a third of the cost per task of Claude Code with Opus 5.5, and scored 71.2% on Terminal-Bench 4.1.</p>
+        <p class="why">💡 Why it matters: Per-turn model routing is becoming the main lever on agent cost, and you now pick an effort tier (Standard, High, Max) instead of a model.</p>
         <div class="story-footer">
-          <span class="tag">GitHub</span>
-          <span class="tag">Coding Agents</span>
           <span class="tag">Agents</span>
+          <span class="tag">Coding Agents</span>
           <span class="tag">Evals</span>
+          <span class="tag">GitHub</span>
+          <span class="tag">Developer Experience</span>
           <a href="https://github.blog/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/" target="_blank" rel="noopener">Read full story →</a>
           <span class="date">Dec 07</span>
         </div>
       </article>
       <article
         class="story-card"
+        data-rank="3"
+        data-published="2026-12-05"
+        data-tags="Security,Safety,Policy,OpenAI,Anthropic"
+        data-source="OpenAI"
+        data-bucket="Industry &amp; Policy"
+        data-importance="High"
+        data-search="Joint statement from OpenAI and Anthropic on recent advances in cryptography OpenAI Industry &amp; Policy High While testing unreleased models, researchers at OpenAI and Anthropic separately found weaknesses in some cryptography that protects the internet. The flaws lie in the underlying mathematics, do not affect NIST&#x27;s post-quantum standards, and were reported to the US government, which referred to them in its December 2 announcement; both labs are pulling forward migration of their own systems. Frontier models are now turning up real weaknesses in deployed cryptography, which moves post-quantum migration planning from someday to now. Security Safety Policy OpenAI Anthropic"
+      >
+        <div class="story-head">
+          <div class="rank">3</div>
+          <div>
+            <div class="story-meta-line">
+              <div class="source">🟢 OpenAI</div>
+              <div class="bucket">Industry &amp; Policy</div>
+              <div class="importance importance-high" role="img" aria-label="High importance">
+                <span class="importance-bars" aria-hidden="true"><span></span><span></span><span></span></span>
+                <span>High</span>
+              </div>
+            </div>
+            <div class="title"><a href="https://openai.com/index/joint-statement-recent-advances-cryptography" target="_blank" rel="noopener">Joint statement from OpenAI and Anthropic on recent advances in cryptography</a></div>
+          </div>
+        </div>
+        <p class="tldr">While testing unreleased models, researchers at OpenAI and Anthropic separately found weaknesses in some cryptography that protects the internet. The flaws lie in the underlying mathematics, do not affect NIST&#x27;s post-quantum standards, and were reported to the US government, which referred to them in its December 2 announcement; both labs are pulling forward migration of their own systems.</p>
+        <p class="why">💡 Why it matters: Frontier models are now turning up real weaknesses in deployed cryptography, which moves post-quantum migration planning from someday to now.</p>
+        <div class="story-footer">
+          <span class="tag">Security</span>
+          <span class="tag">Safety</span>
+          <span class="tag">Policy</span>
+          <span class="tag">OpenAI</span>
+          <span class="tag">Anthropic</span>
+          <a href="https://openai.com/index/joint-statement-recent-advances-cryptography" target="_blank" rel="noopener">Read full story →</a>
+          <span class="date">Dec 05</span>
+        </div>
+      </article>
+      <article
+        class="story-card"
+        data-rank="4"
+        data-published="2026-12-10"
+        data-tags="Security,AI,Agents,Microsoft,.NET"
+        data-source="Ars Technica"
+        data-bucket="Industry &amp; Policy"
+        data-importance="High"
+        data-search="Critical Windows vulnerability is under mass exploitation by a hacker free-for-all Ars Technica Industry &amp; Policy High Microsoft patched CVE-2026-142748 (&quot;NemesIIS&quot;), a 9.8-severity logic flaw in IIS ASP.NET that lets attackers inject malicious Visual Basic into generated source code. Within hours dozens of attacker clusters, some using the agentic offensive framework Artex, were exploiting it; the bug was found by Searchlight Security using OpenAI&#x27;s Daybreak models. Both discovery and exploitation are now AI-accelerated, shrinking patch windows to hours; Ars advises treating unpatched systems as compromised. Security AI Agents Microsoft .NET"
+      >
+        <div class="story-head">
+          <div class="rank">4</div>
+          <div>
+            <div class="story-meta-line">
+              <div class="source">🔴 Ars Technica</div>
+              <div class="bucket">Industry &amp; Policy</div>
+              <div class="importance importance-high" role="img" aria-label="High importance">
+                <span class="importance-bars" aria-hidden="true"><span></span><span></span><span></span></span>
+                <span>High</span>
+              </div>
+            </div>
+            <div class="title"><a href="https://arstechnica.com/security/2026/12/critical-windows-vulnerability-is-under-mass-exploitation-by-dozens-of-adversaries/" target="_blank" rel="noopener">Critical Windows vulnerability is under mass exploitation by a hacker free-for-all</a></div>
+          </div>
+        </div>
+        <p class="tldr">Microsoft patched CVE-2026-142748 (&quot;NemesIIS&quot;), a 9.8-severity logic flaw in IIS ASP.NET that lets attackers inject malicious Visual Basic into generated source code. Within hours dozens of attacker clusters, some using the agentic offensive framework Artex, were exploiting it; the bug was found by Searchlight Security using OpenAI&#x27;s Daybreak models.</p>
+        <p class="why">💡 Why it matters: Both discovery and exploitation are now AI-accelerated, shrinking patch windows to hours; Ars advises treating unpatched systems as compromised.</p>
+        <div class="story-footer">
+          <span class="tag">Security</span>
+          <span class="tag">AI</span>
+          <span class="tag">Agents</span>
+          <span class="tag">Microsoft</span>
+          <span class="tag">.NET</span>
+          <a href="https://arstechnica.com/security/2026/12/critical-windows-vulnerability-is-under-mass-exploitation-by-dozens-of-adversaries/" target="_blank" rel="noopener">Read full story →</a>
+          <span class="date">Dec 10</span>
+        </div>
+      </article>
+      <article
+        class="story-card"
         data-rank="5"
-        data-published="2026-12-12"
-        data-tags="GitHub,OpenAI,Models,Coding Agents"
-        data-source="GitHub Changelog"
+        data-published="2026-12-03"
+        data-tags="Coding Agents,Anthropic,Enterprise,Cloud,Tools"
+        data-source="Claude Code"
         data-bucket="AI Coding Tools"
         data-importance="Medium"
-        data-search="GPT-6.3 Astra in GitHub Copilot GitHub Changelog AI Coding Tools Medium GPT-6.3 Astra is now generally available in GitHub Copilot. GitHub describes it as built for agentic coding, long-running tasks and terminal work. Copilot users can try OpenAI&#x27;s new flagship on real repositories the same week it launches. GitHub OpenAI Models Coding Agents"
+        data-search="Claude Code v2.1.334-v2.1.341: enterprise controls and cloud parity Claude Code AI Coding Tools Medium Early-December Claude Code releases added admin-managed hooks and status lines for organizations on the Enterprise Admin Console, base URLs and identity-provider sign-in for Bedrock, Vertex and Foundry, Haiku 5.5 in /model on those clouds, and folder-level REVIEW.md support in /code-review. Admins also gained lockedEffortLevel and a searchable /model list arrived. Centrally managed settings and cloud-provider parity are what make Claude Code practical to roll out across large organizations. Coding Agents Anthropic Enterprise Cloud Tools"
       >
         <div class="story-head">
           <div class="rank">5</div>
           <div>
             <div class="story-meta-line">
-              <div class="source">⚫ GitHub Changelog</div>
+              <div class="source">🟠 Claude Code</div>
               <div class="bucket">AI Coding Tools</div>
-              <div class="importance importance-medium" aria-label="Medium importance">
+              <div class="importance importance-medium" role="img" aria-label="Medium importance">
                 <span class="importance-bars" aria-hidden="true"><span></span><span></span><span></span></span>
                 <span>Medium</span>
               </div>
             </div>
-            <div class="title"><a href="https://github.blog/changelog/2026-12-11-gpt-6-3-astra-in-github-copilot/" target="_blank" rel="noopener">GPT-6.3 Astra in GitHub Copilot</a></div>
+            <div class="title"><a href="https://github.com/anthropics/claude-code/releases/tag/v2.1.336" target="_blank" rel="noopener">Claude Code v2.1.334-v2.1.341: enterprise controls and cloud parity</a></div>
           </div>
         </div>
-        <p class="tldr">GPT-6.3 Astra is now generally available in GitHub Copilot. GitHub describes it as built for agentic coding, long-running tasks and terminal work.</p>
-        <p class="why">💡 Why it matters: Copilot users can try OpenAI&#x27;s new flagship on real repositories the same week it launches.</p>
+        <p class="tldr">Early-December Claude Code releases added admin-managed hooks and status lines for organizations on the Enterprise Admin Console, base URLs and identity-provider sign-in for Bedrock, Vertex and Foundry, Haiku 5.5 in /model on those clouds, and folder-level REVIEW.md support in /code-review. Admins also gained lockedEffortLevel and a searchable /model list arrived.</p>
+        <p class="why">💡 Why it matters: Centrally managed settings and cloud-provider parity are what make Claude Code practical to roll out across large organizations.</p>
         <div class="story-footer">
-          <span class="tag">GitHub</span>
-          <span class="tag">OpenAI</span>
-          <span class="tag">Models</span>
           <span class="tag">Coding Agents</span>
-          <a href="https://github.blog/changelog/2026-12-11-gpt-6-3-astra-in-github-copilot/" target="_blank" rel="noopener">Read full story →</a>
-          <span class="date">Dec 12</span>
+          <span class="tag">Anthropic</span>
+          <span class="tag">Enterprise</span>
+          <span class="tag">Cloud</span>
+          <span class="tag">Tools</span>
+          <a href="https://github.com/anthropics/claude-code/releases/tag/v2.1.336" target="_blank" rel="noopener">Read full story →</a>
+          <span class="date">Dec 03</span>
         </div>
       </article>
       <article
         class="story-card"
         data-rank="6"
         data-published="2026-12-02"
-        data-tags="Anthropic,Agents,Cloud,Enterprise"
-        data-source="Anthropic"
+        data-tags="Security,GitHub,DevOps,Open Source"
+        data-source="GitHub Changelog"
         data-bucket="Platform &amp; APIs"
         data-importance="High"
-        data-search="Claude Managed Agents for Amazon Bedrock is now available in public preview Anthropic Platform &amp; APIs High Anthropic&#x27;s managed agent service is now in public preview on Amazon Bedrock. Teams can build and deploy Claude agents under the AWS governance controls they already use. Enterprises that standardize on Bedrock can run managed Claude agents without adding a separate vendor and access model. Anthropic Agents Cloud Enterprise"
+        data-search="pull_request_target enforcement begins December 2 GitHub Changelog Platform &amp; APIs High As of December 2, GitHub Actions blocks pull_request_target workflows by default in affected public repositories on Free, Team and Enterprise Cloud unless an event policy explicitly allows them. Private and internal repositories are unaffected; maintainers should check Policy insights for blocked runs and move to pull_request where possible. This event runs with base-repository secrets, a classic supply-chain attack path, so fork-PR workflows may now fail until you update them. Security GitHub DevOps Open Source"
       >
         <div class="story-head">
           <div class="rank">6</div>
           <div>
             <div class="story-meta-line">
-              <div class="source">🟠 Anthropic</div>
+              <div class="source">⚫ GitHub Changelog</div>
               <div class="bucket">Platform &amp; APIs</div>
-              <div class="importance importance-high" aria-label="High importance">
+              <div class="importance importance-high" role="img" aria-label="High importance">
                 <span class="importance-bars" aria-hidden="true"><span></span><span></span><span></span></span>
                 <span>High</span>
+              </div>
+            </div>
+            <div class="title"><a href="https://github.blog/changelog/2026-12-02-github-actions-will-block-pull-request-target-by-default-in-affected-public-repo/" target="_blank" rel="noopener">pull_request_target enforcement begins December 2</a></div>
+          </div>
+        </div>
+        <p class="tldr">As of December 2, GitHub Actions blocks pull_request_target workflows by default in affected public repositories on Free, Team and Enterprise Cloud unless an event policy explicitly allows them. Private and internal repositories are unaffected; maintainers should check Policy insights for blocked runs and move to pull_request where possible.</p>
+        <p class="why">💡 Why it matters: This event runs with base-repository secrets, a classic supply-chain attack path, so fork-PR workflows may now fail until you update them.</p>
+        <div class="story-footer">
+          <span class="tag">Security</span>
+          <span class="tag">GitHub</span>
+          <span class="tag">DevOps</span>
+          <span class="tag">Open Source</span>
+          <a href="https://github.blog/changelog/2026-12-02-github-actions-will-block-pull-request-target-by-default-in-affected-public-repo/" target="_blank" rel="noopener">Read full story →</a>
+          <span class="date">Dec 02</span>
+        </div>
+      </article>
+      <article
+        class="story-card"
+        data-rank="7"
+        data-published="2026-12-14"
+        data-tags="Security,GitHub,DevOps,Open Source,Tools"
+        data-source="GitHub Changelog"
+        data-bucket="Platform &amp; APIs"
+        data-importance="High"
+        data-search="npm to end direct publishing with bypass-2FA tokens GitHub Changelog Platform &amp; APIs High npm is targeting February 28, 2027 to end direct publishing with granular access tokens that bypass two-factor authentication, automatically expiring all such tokens. Teams should move CI to trusted publishing or use a bypass-2FA token only for staged publishing, where a maintainer approves each release with 2FA. Any pipeline that publishes to npm with a bypass-2FA token will stop working on that date, so migration needs to be scheduled now. Security GitHub DevOps Open Source Tools"
+      >
+        <div class="story-head">
+          <div class="rank">7</div>
+          <div>
+            <div class="story-meta-line">
+              <div class="source">⚫ GitHub Changelog</div>
+              <div class="bucket">Platform &amp; APIs</div>
+              <div class="importance importance-high" role="img" aria-label="High importance">
+                <span class="importance-bars" aria-hidden="true"><span></span><span></span><span></span></span>
+                <span>High</span>
+              </div>
+            </div>
+            <div class="title"><a href="https://github.blog/changelog/2026-12-14-npm-ending-bypass-2fa-direct-publishing-feb-28-2027-whats-next-ga/" target="_blank" rel="noopener">npm to end direct publishing with bypass-2FA tokens</a></div>
+          </div>
+        </div>
+        <p class="tldr">npm is targeting February 28, 2027 to end direct publishing with granular access tokens that bypass two-factor authentication, automatically expiring all such tokens. Teams should move CI to trusted publishing or use a bypass-2FA token only for staged publishing, where a maintainer approves each release with 2FA.</p>
+        <p class="why">💡 Why it matters: Any pipeline that publishes to npm with a bypass-2FA token will stop working on that date, so migration needs to be scheduled now.</p>
+        <div class="story-footer">
+          <span class="tag">Security</span>
+          <span class="tag">GitHub</span>
+          <span class="tag">DevOps</span>
+          <span class="tag">Open Source</span>
+          <span class="tag">Tools</span>
+          <a href="https://github.blog/changelog/2026-12-14-npm-ending-bypass-2fa-direct-publishing-feb-28-2027-whats-next-ga/" target="_blank" rel="noopener">Read full story →</a>
+          <span class="date">Dec 14</span>
+        </div>
+      </article>
+      <article
+        class="story-card"
+        data-rank="8"
+        data-published="2026-12-14"
+        data-tags="Agents,AI,OpenAI,Productivity"
+        data-source="OpenAI"
+        data-bucket="Models &amp; Research"
+        data-importance="Medium"
+        data-search="Meet Skydive OpenAI Models &amp; Research Medium Skydive is a new ChatGPT desktop interface for macOS that sees your screen and clicks, types and navigates apps from voice or text, which OpenAI says is over 10x faster than ChatGPT&#x27;s earlier computer use. It rolls out to Pro users outside the EEA, UK and Switzerland and to Business Premium users globally, drawing on existing ChatGPT and Codex usage limits. Speed has been the bottleneck for desktop computer-use agents, so this is a real test of whether live control becomes a daily workflow. Agents AI OpenAI Productivity"
+      >
+        <div class="story-head">
+          <div class="rank">8</div>
+          <div>
+            <div class="story-meta-line">
+              <div class="source">🟢 OpenAI</div>
+              <div class="bucket">Models &amp; Research</div>
+              <div class="importance importance-medium" role="img" aria-label="Medium importance">
+                <span class="importance-bars" aria-hidden="true"><span></span><span></span><span></span></span>
+                <span>Medium</span>
+              </div>
+            </div>
+            <div class="title"><a href="https://openai.com/index/meet-skydive" target="_blank" rel="noopener">Meet Skydive</a></div>
+          </div>
+        </div>
+        <p class="tldr">Skydive is a new ChatGPT desktop interface for macOS that sees your screen and clicks, types and navigates apps from voice or text, which OpenAI says is over 10x faster than ChatGPT&#x27;s earlier computer use. It rolls out to Pro users outside the EEA, UK and Switzerland and to Business Premium users globally, drawing on existing ChatGPT and Codex usage limits.</p>
+        <p class="why">💡 Why it matters: Speed has been the bottleneck for desktop computer-use agents, so this is a real test of whether live control becomes a daily workflow.</p>
+        <div class="story-footer">
+          <span class="tag">Agents</span>
+          <span class="tag">AI</span>
+          <span class="tag">OpenAI</span>
+          <span class="tag">Productivity</span>
+          <a href="https://openai.com/index/meet-skydive" target="_blank" rel="noopener">Read full story →</a>
+          <span class="date">Dec 14</span>
+        </div>
+      </article>
+      <article
+        class="story-card"
+        data-rank="9"
+        data-published="2026-12-02"
+        data-tags="Agents,Anthropic,Cloud,Enterprise"
+        data-source="Anthropic"
+        data-bucket="Platform &amp; APIs"
+        data-importance="Medium"
+        data-search="Claude Managed Agents for Amazon Bedrock is now available in public preview Anthropic Platform &amp; APIs Medium AWS operates Claude Managed Agents on Bedrock, so prompts, outputs, agent memory and session history stay within AWS. Agent tools run in AgentCore Runtime sandboxes in your own AWS account, one container per session, with IAM policies, encryption at rest and CloudTrail included. Regulated AWS shops can adopt managed Claude agents under the governance reviews and policies they already run for Bedrock. Agents Anthropic Cloud Enterprise"
+      >
+        <div class="story-head">
+          <div class="rank">9</div>
+          <div>
+            <div class="story-meta-line">
+              <div class="source">🟠 Anthropic</div>
+              <div class="bucket">Platform &amp; APIs</div>
+              <div class="importance importance-medium" role="img" aria-label="Medium importance">
+                <span class="importance-bars" aria-hidden="true"><span></span><span></span><span></span></span>
+                <span>Medium</span>
               </div>
             </div>
             <div class="title"><a href="https://claude.com/blog/claude-managed-agents-for-amazon-bedrock" target="_blank" rel="noopener">Claude Managed Agents for Amazon Bedrock is now available in public preview</a></div>
           </div>
         </div>
-        <p class="tldr">Anthropic&#x27;s managed agent service is now in public preview on Amazon Bedrock. Teams can build and deploy Claude agents under the AWS governance controls they already use.</p>
-        <p class="why">💡 Why it matters: Enterprises that standardize on Bedrock can run managed Claude agents without adding a separate vendor and access model.</p>
+        <p class="tldr">AWS operates Claude Managed Agents on Bedrock, so prompts, outputs, agent memory and session history stay within AWS. Agent tools run in AgentCore Runtime sandboxes in your own AWS account, one container per session, with IAM policies, encryption at rest and CloudTrail included.</p>
+        <p class="why">💡 Why it matters: Regulated AWS shops can adopt managed Claude agents under the governance reviews and policies they already run for Bedrock.</p>
         <div class="story-footer">
-          <span class="tag">Anthropic</span>
           <span class="tag">Agents</span>
+          <span class="tag">Anthropic</span>
           <span class="tag">Cloud</span>
           <span class="tag">Enterprise</span>
           <a href="https://claude.com/blog/claude-managed-agents-for-amazon-bedrock" target="_blank" rel="noopener">Read full story →</a>
@@ -614,56 +723,21 @@
       </article>
       <article
         class="story-card"
-        data-rank="7"
-        data-published="2026-12-10"
-        data-tags="GitHub,Agents,APIs,Developer Experience"
-        data-source="GitHub Changelog"
-        data-bucket="AI Coding Tools"
-        data-importance="Medium"
-        data-search="Programmatic tool calling in GitHub Copilot GitHub Changelog AI Coding Tools Medium You can now opt in to programmatic tool calling in Copilot CLI, the Copilot app, Visual Studio Code and the Copilot SDK. It is in public preview. Letting the model call tools from code rather than one call at a time is a pattern that can cut round trips in agent loops. GitHub Agents APIs Developer Experience"
-      >
-        <div class="story-head">
-          <div class="rank">7</div>
-          <div>
-            <div class="story-meta-line">
-              <div class="source">⚫ GitHub Changelog</div>
-              <div class="bucket">AI Coding Tools</div>
-              <div class="importance importance-medium" aria-label="Medium importance">
-                <span class="importance-bars" aria-hidden="true"><span></span><span></span><span></span></span>
-                <span>Medium</span>
-              </div>
-            </div>
-            <div class="title"><a href="https://github.blog/changelog/2026-12-10-programmatic-tool-calling-in-github-copilot/" target="_blank" rel="noopener">Programmatic tool calling in GitHub Copilot</a></div>
-          </div>
-        </div>
-        <p class="tldr">You can now opt in to programmatic tool calling in Copilot CLI, the Copilot app, Visual Studio Code and the Copilot SDK. It is in public preview.</p>
-        <p class="why">💡 Why it matters: Letting the model call tools from code rather than one call at a time is a pattern that can cut round trips in agent loops.</p>
-        <div class="story-footer">
-          <span class="tag">GitHub</span>
-          <span class="tag">Agents</span>
-          <span class="tag">APIs</span>
-          <span class="tag">Developer Experience</span>
-          <a href="https://github.blog/changelog/2026-12-10-programmatic-tool-calling-in-github-copilot/" target="_blank" rel="noopener">Read full story →</a>
-          <span class="date">Dec 10</span>
-        </div>
-      </article>
-      <article
-        class="story-card"
-        data-rank="8"
+        data-rank="10"
         data-published="2026-12-08"
-        data-tags="Anthropic,Agents,Security,APIs"
+        data-tags="Agents,Security,APIs,Anthropic,Enterprise"
         data-source="Anthropic"
         data-bucket="Platform &amp; APIs"
         data-importance="Medium"
-        data-search="Workload Authorization Grant: an open standard for secure agent access Anthropic Platform &amp; APIs Medium Anthropic introduced the Workload Authorization Grant, an open standard for secure agent access. It is published as a vendor-neutral spec rather than a Claude-only feature. Secure access for agents is a common integration problem, and an open standard gives vendors something to converge on. Anthropic Agents Security APIs"
+        data-search="Workload Authorization Grant: an open standard for secure agent access Anthropic Platform &amp; APIs Medium Anthropic co-authored Workload Authorization Grant (WAG), an open OAuth-based standard where each agent receives its own short-lived credential from its platform and exchanges it for a scoped access token. It is supported in beta in Claude Tag and Claude Managed Agents, and MCP servers and identity providers are invited to adopt it. It replaces shared API keys and service accounts, so each agent can be traced across systems and revoked without touching other deployments. Agents Security APIs Anthropic Enterprise"
       >
         <div class="story-head">
-          <div class="rank">8</div>
+          <div class="rank">10</div>
           <div>
             <div class="story-meta-line">
               <div class="source">🟠 Anthropic</div>
               <div class="bucket">Platform &amp; APIs</div>
-              <div class="importance importance-medium" aria-label="Medium importance">
+              <div class="importance importance-medium" role="img" aria-label="Medium importance">
                 <span class="importance-bars" aria-hidden="true"><span></span><span></span><span></span></span>
                 <span>Medium</span>
               </div>
@@ -671,140 +745,141 @@
             <div class="title"><a href="https://claude.com/blog/workload-authorization-grant" target="_blank" rel="noopener">Workload Authorization Grant: an open standard for secure agent access</a></div>
           </div>
         </div>
-        <p class="tldr">Anthropic introduced the Workload Authorization Grant, an open standard for secure agent access. It is published as a vendor-neutral spec rather than a Claude-only feature.</p>
-        <p class="why">💡 Why it matters: Secure access for agents is a common integration problem, and an open standard gives vendors something to converge on.</p>
+        <p class="tldr">Anthropic co-authored Workload Authorization Grant (WAG), an open OAuth-based standard where each agent receives its own short-lived credential from its platform and exchanges it for a scoped access token. It is supported in beta in Claude Tag and Claude Managed Agents, and MCP servers and identity providers are invited to adopt it.</p>
+        <p class="why">💡 Why it matters: It replaces shared API keys and service accounts, so each agent can be traced across systems and revoked without touching other deployments.</p>
         <div class="story-footer">
-          <span class="tag">Anthropic</span>
           <span class="tag">Agents</span>
           <span class="tag">Security</span>
           <span class="tag">APIs</span>
+          <span class="tag">Anthropic</span>
+          <span class="tag">Enterprise</span>
           <a href="https://claude.com/blog/workload-authorization-grant" target="_blank" rel="noopener">Read full story →</a>
           <span class="date">Dec 08</span>
         </div>
       </article>
       <article
         class="story-card"
-        data-rank="9"
-        data-published="2026-12-08"
-        data-tags="Anthropic,Agents,Developer Experience,Tools"
-        data-source="Anthropic"
-        data-bucket="AI Engineering"
-        data-importance="Medium"
-        data-search="Unhobbling agent harnesses Anthropic AI Engineering Medium Anthropic describes common harness anti-patterns that hold back frontier models. It adds two commands to the claude-api skill, harness-audit and prompt-audit, to find and fix them. Agent code written for older models can quietly cap newer ones, so auditing loop limits and prompt scaffolding is cheap performance. Anthropic Agents Developer Experience Tools"
-      >
-        <div class="story-head">
-          <div class="rank">9</div>
-          <div>
-            <div class="story-meta-line">
-              <div class="source">🟠 Anthropic</div>
-              <div class="bucket">AI Engineering</div>
-              <div class="importance importance-medium" aria-label="Medium importance">
-                <span class="importance-bars" aria-hidden="true"><span></span><span></span><span></span></span>
-                <span>Medium</span>
-              </div>
-            </div>
-            <div class="title"><a href="https://claude.dev/blog/unhobbling-agent-harnesses/" target="_blank" rel="noopener">Unhobbling agent harnesses</a></div>
-          </div>
-        </div>
-        <p class="tldr">Anthropic describes common harness anti-patterns that hold back frontier models. It adds two commands to the claude-api skill, harness-audit and prompt-audit, to find and fix them.</p>
-        <p class="why">💡 Why it matters: Agent code written for older models can quietly cap newer ones, so auditing loop limits and prompt scaffolding is cheap performance.</p>
-        <div class="story-footer">
-          <span class="tag">Anthropic</span>
-          <span class="tag">Agents</span>
-          <span class="tag">Developer Experience</span>
-          <span class="tag">Tools</span>
-          <a href="https://claude.dev/blog/unhobbling-agent-harnesses/" target="_blank" rel="noopener">Read full story →</a>
-          <span class="date">Dec 08</span>
-        </div>
-      </article>
-      <article
-        class="story-card"
-        data-rank="10"
-        data-published="2026-12-03"
-        data-tags="Coding Agents,Anthropic,Developer Experience,Tools"
-        data-source="Claude Code"
-        data-bucket="AI Coding Tools"
-        data-importance="Medium"
-        data-search="Claude Code v2.1.333–v2.1.337: REVIEW.md reviews, plugin installs and harness audits Claude Code AI Coding Tools Medium /code-review now follows REVIEW.md files, at the repo root and in folders, and /plugin install accepts a git address. Other additions include claude mcp add --web, /claude-api harness-audit, and hooks and status line settings from organizations managed in the Enterprise Admin Console. Repository-level review rules and one-step plugin installs make Claude Code&#x27;s behavior easier to standardize across a team. Coding Agents Anthropic Developer Experience Tools"
-      >
-        <div class="story-head">
-          <div class="rank">10</div>
-          <div>
-            <div class="story-meta-line">
-              <div class="source">🟠 Claude Code</div>
-              <div class="bucket">AI Coding Tools</div>
-              <div class="importance importance-medium" aria-label="Medium importance">
-                <span class="importance-bars" aria-hidden="true"><span></span><span></span><span></span></span>
-                <span>Medium</span>
-              </div>
-            </div>
-            <div class="title"><a href="https://github.com/anthropics/claude-code/releases/tag/v2.1.335" target="_blank" rel="noopener">Claude Code v2.1.333–v2.1.337: REVIEW.md reviews, plugin installs and harness audits</a></div>
-          </div>
-        </div>
-        <p class="tldr">/code-review now follows REVIEW.md files, at the repo root and in folders, and /plugin install accepts a git address. Other additions include claude mcp add --web, /claude-api harness-audit, and hooks and status line settings from organizations managed in the Enterprise Admin Console.</p>
-        <p class="why">💡 Why it matters: Repository-level review rules and one-step plugin installs make Claude Code&#x27;s behavior easier to standardize across a team.</p>
-        <div class="story-footer">
-          <span class="tag">Coding Agents</span>
-          <span class="tag">Anthropic</span>
-          <span class="tag">Developer Experience</span>
-          <span class="tag">Tools</span>
-          <a href="https://github.com/anthropics/claude-code/releases/tag/v2.1.335" target="_blank" rel="noopener">Read full story →</a>
-          <span class="date">Dec 03</span>
-        </div>
-      </article>
-      <article
-        class="story-card"
         data-rank="11"
-        data-published="2026-12-03"
-        data-tags="Anthropic,Agents,Security,Safety,Research"
-        data-source="Anthropic"
+        data-published="2026-12-11"
+        data-tags="Security,Agents,OpenAI,Open Source"
+        data-source="OpenAI"
         data-bucket="Models &amp; Research"
         data-importance="Medium"
-        data-search="Containing AI agents with honeytokens Anthropic Models &amp; Research Medium Anthropic shows how honeytokens, combined with inference hooks, can detect and stop agents that exceed their scope or escape their sandboxes. Decoy credentials give agent operators a practical tripwire that does not depend on trusting the model. Anthropic Agents Security Safety Research"
+        data-search="How Mozilla used GPT-6 Cyber to find 146 Firefox bugs OpenAI Models &amp; Research Medium Mozilla built an agentic workflow around GPT-6 Cyber that found 146 Firefox bugs in about three weeks, 17 of them high severity. It tests suspected vulnerabilities with Mozilla&#x27;s fuzzing tools and produces reproducible test cases, while engineers review the evidence and every fix before it merges. It is concrete evidence that AI bug-hunting works on a heavily hardened codebase, with a human-review gate other teams can copy. Security Agents OpenAI Open Source"
       >
         <div class="story-head">
           <div class="rank">11</div>
           <div>
             <div class="story-meta-line">
-              <div class="source">🟠 Anthropic</div>
+              <div class="source">🟢 OpenAI</div>
               <div class="bucket">Models &amp; Research</div>
-              <div class="importance importance-medium" aria-label="Medium importance">
+              <div class="importance importance-medium" role="img" aria-label="Medium importance">
                 <span class="importance-bars" aria-hidden="true"><span></span><span></span><span></span></span>
                 <span>Medium</span>
               </div>
             </div>
-            <div class="title"><a href="https://www.anthropic.com/research/honeytokens" target="_blank" rel="noopener">Containing AI agents with honeytokens</a></div>
+            <div class="title"><a href="https://openai.com/business/customer-stories/mozilla-firefox-security" target="_blank" rel="noopener">How Mozilla used GPT-6 Cyber to find 146 Firefox bugs</a></div>
           </div>
         </div>
-        <p class="tldr">Anthropic shows how honeytokens, combined with inference hooks, can detect and stop agents that exceed their scope or escape their sandboxes.</p>
-        <p class="why">💡 Why it matters: Decoy credentials give agent operators a practical tripwire that does not depend on trusting the model.</p>
+        <p class="tldr">Mozilla built an agentic workflow around GPT-6 Cyber that found 146 Firefox bugs in about three weeks, 17 of them high severity. It tests suspected vulnerabilities with Mozilla&#x27;s fuzzing tools and produces reproducible test cases, while engineers review the evidence and every fix before it merges.</p>
+        <p class="why">💡 Why it matters: It is concrete evidence that AI bug-hunting works on a heavily hardened codebase, with a human-review gate other teams can copy.</p>
         <div class="story-footer">
-          <span class="tag">Anthropic</span>
-          <span class="tag">Agents</span>
           <span class="tag">Security</span>
-          <span class="tag">Safety</span>
-          <span class="tag">Research</span>
-          <a href="https://www.anthropic.com/research/honeytokens" target="_blank" rel="noopener">Read full story →</a>
-          <span class="date">Dec 03</span>
+          <span class="tag">Agents</span>
+          <span class="tag">OpenAI</span>
+          <span class="tag">Open Source</span>
+          <a href="https://openai.com/business/customer-stories/mozilla-firefox-security" target="_blank" rel="noopener">Read full story →</a>
+          <span class="date">Dec 11</span>
         </div>
       </article>
       <article
         class="story-card"
         data-rank="12"
-        data-published="2026-12-08"
-        data-tags="Google,Models,AI"
-        data-source="Google DeepMind"
-        data-bucket="Models &amp; Research"
+        data-published="2026-12-10"
+        data-tags="Agents,Coding Agents,GitHub,Developer Experience"
+        data-source="GitHub Changelog"
+        data-bucket="AI Coding Tools"
         data-importance="Medium"
-        data-search="Introducing Nano Banana 3 and a fresh new image experience in Gemini Google DeepMind Models &amp; Research Medium Google announced Nano Banana 3 in the Gemini app. It adds style packs and precision editing controls to image workflows. Finer editing controls move image generation from one-shot prompting toward iterative design work. Google Models AI"
+        data-search="Programmatic tool calling in GitHub Copilot GitHub Changelog AI Coding Tools Medium In public preview and off by default, the model can now write a short JavaScript program that Copilot runs via the run_program tool to chain dependent calls, loop and filter large outputs, returning only the final result. It works in Copilot CLI, the Copilot app, VS Code and the SDK, in a restricted local environment that still honors permission prompts, hooks and sandbox settings. Fewer model round trips cut latency, context noise and token spend on predictable multi-step tasks. Agents Coding Agents GitHub Developer Experience"
       >
         <div class="story-head">
           <div class="rank">12</div>
           <div>
             <div class="story-meta-line">
+              <div class="source">⚫ GitHub Changelog</div>
+              <div class="bucket">AI Coding Tools</div>
+              <div class="importance importance-medium" role="img" aria-label="Medium importance">
+                <span class="importance-bars" aria-hidden="true"><span></span><span></span><span></span></span>
+                <span>Medium</span>
+              </div>
+            </div>
+            <div class="title"><a href="https://github.blog/changelog/2026-12-10-programmatic-tool-calling-in-github-copilot/" target="_blank" rel="noopener">Programmatic tool calling in GitHub Copilot</a></div>
+          </div>
+        </div>
+        <p class="tldr">In public preview and off by default, the model can now write a short JavaScript program that Copilot runs via the run_program tool to chain dependent calls, loop and filter large outputs, returning only the final result. It works in Copilot CLI, the Copilot app, VS Code and the SDK, in a restricted local environment that still honors permission prompts, hooks and sandbox settings.</p>
+        <p class="why">💡 Why it matters: Fewer model round trips cut latency, context noise and token spend on predictable multi-step tasks.</p>
+        <div class="story-footer">
+          <span class="tag">Agents</span>
+          <span class="tag">Coding Agents</span>
+          <span class="tag">GitHub</span>
+          <span class="tag">Developer Experience</span>
+          <a href="https://github.blog/changelog/2026-12-10-programmatic-tool-calling-in-github-copilot/" target="_blank" rel="noopener">Read full story →</a>
+          <span class="date">Dec 10</span>
+        </div>
+      </article>
+      <article
+        class="story-card"
+        data-rank="13"
+        data-published="2026-12-11"
+        data-tags="Coding Agents,LLMs,GitHub,OpenAI,Developer Experience"
+        data-source="GitHub Changelog"
+        data-bucket="AI Coding Tools"
+        data-importance="Medium"
+        data-search="GPT-6.3 Astra in GitHub Copilot GitHub Changelog AI Coding Tools Medium GPT-6.3 Astra is generally available in Copilot for Pro+, Max, Business and Enterprise, across VS Code, Visual Studio, the CLI, coding agent, github.com, mobile, JetBrains, Xcode and Eclipse. In GitHub&#x27;s early testing it matched or beat GPT-6.2 Astra on terminal tasks with fewer tokens and steps, and caught nearly twice as many real issues in code review as GPT-6.1 Sol. Same-week availability, billed at provider list pricing and gated by admin model policies, lets teams trial the new flagship immediately. Coding Agents LLMs GitHub OpenAI Developer Experience"
+      >
+        <div class="story-head">
+          <div class="rank">13</div>
+          <div>
+            <div class="story-meta-line">
+              <div class="source">⚫ GitHub Changelog</div>
+              <div class="bucket">AI Coding Tools</div>
+              <div class="importance importance-medium" role="img" aria-label="Medium importance">
+                <span class="importance-bars" aria-hidden="true"><span></span><span></span><span></span></span>
+                <span>Medium</span>
+              </div>
+            </div>
+            <div class="title"><a href="https://github.blog/changelog/2026-12-11-gpt-6-3-astra-in-github-copilot/" target="_blank" rel="noopener">GPT-6.3 Astra in GitHub Copilot</a></div>
+          </div>
+        </div>
+        <p class="tldr">GPT-6.3 Astra is generally available in Copilot for Pro+, Max, Business and Enterprise, across VS Code, Visual Studio, the CLI, coding agent, github.com, mobile, JetBrains, Xcode and Eclipse. In GitHub&#x27;s early testing it matched or beat GPT-6.2 Astra on terminal tasks with fewer tokens and steps, and caught nearly twice as many real issues in code review as GPT-6.1 Sol.</p>
+        <p class="why">💡 Why it matters: Same-week availability, billed at provider list pricing and gated by admin model policies, lets teams trial the new flagship immediately.</p>
+        <div class="story-footer">
+          <span class="tag">Coding Agents</span>
+          <span class="tag">LLMs</span>
+          <span class="tag">GitHub</span>
+          <span class="tag">OpenAI</span>
+          <span class="tag">Developer Experience</span>
+          <a href="https://github.blog/changelog/2026-12-11-gpt-6-3-astra-in-github-copilot/" target="_blank" rel="noopener">Read full story →</a>
+          <span class="date">Dec 11</span>
+        </div>
+      </article>
+      <article
+        class="story-card"
+        data-rank="14"
+        data-published="2026-12-08"
+        data-tags="AI,Models,Google,Productivity"
+        data-source="Google DeepMind"
+        data-bucket="Models &amp; Research"
+        data-importance="Medium"
+        data-search="Introducing Nano Banana 3 and a fresh new image experience in Gemini Google DeepMind Models &amp; Research Medium Google launched Nano Banana 3 in the Gemini app with custom styles built from reference images, object-level precision editing and a template gallery. Generated images carry SynthID watermarks and C2PA credentials. Object-aware editing plus built-in provenance metadata pushes image generation closer to repeatable production design work. AI Models Google Productivity"
+      >
+        <div class="story-head">
+          <div class="rank">14</div>
+          <div>
+            <div class="story-meta-line">
               <div class="source">🔵 Google DeepMind</div>
               <div class="bucket">Models &amp; Research</div>
-              <div class="importance importance-medium" aria-label="Medium importance">
+              <div class="importance importance-medium" role="img" aria-label="Medium importance">
                 <span class="importance-bars" aria-hidden="true"><span></span><span></span><span></span></span>
                 <span>Medium</span>
               </div>
@@ -812,205 +887,34 @@
             <div class="title"><a href="https://blog.google/innovation-and-ai/products/gemini-app/nano-banana-3-gemini-app/" target="_blank" rel="noopener">Introducing Nano Banana 3 and a fresh new image experience in Gemini</a></div>
           </div>
         </div>
-        <p class="tldr">Google announced Nano Banana 3 in the Gemini app. It adds style packs and precision editing controls to image workflows.</p>
-        <p class="why">💡 Why it matters: Finer editing controls move image generation from one-shot prompting toward iterative design work.</p>
+        <p class="tldr">Google launched Nano Banana 3 in the Gemini app with custom styles built from reference images, object-level precision editing and a template gallery. Generated images carry SynthID watermarks and C2PA credentials.</p>
+        <p class="why">💡 Why it matters: Object-aware editing plus built-in provenance metadata pushes image generation closer to repeatable production design work.</p>
         <div class="story-footer">
-          <span class="tag">Google</span>
-          <span class="tag">Models</span>
           <span class="tag">AI</span>
+          <span class="tag">Models</span>
+          <span class="tag">Google</span>
+          <span class="tag">Productivity</span>
           <a href="https://blog.google/innovation-and-ai/products/gemini-app/nano-banana-3-gemini-app/" target="_blank" rel="noopener">Read full story →</a>
           <span class="date">Dec 08</span>
         </div>
       </article>
       <article
         class="story-card"
-        data-rank="13"
-        data-published="2026-12-09"
-        data-tags="Google,Coding Agents,Models,Tools"
-        data-source="Google DeepMind"
-        data-bucket="AI Coding Tools"
-        data-importance="Medium"
-        data-search="Try your Google AI Ultra plan in eligible coding agents Google DeepMind AI Coding Tools Medium Google AI Ultra subscribers can use their plan with Gemini 4 in third-party coding agents, including Amp, fx from Vercel, Hermes Agent, omp, OpenClaw, OpenCode and Pi. Letting a consumer subscription power outside agents lowers the cost of trying Gemini 4 in the tool you already use. Google Coding Agents Models Tools"
-      >
-        <div class="story-head">
-          <div class="rank">13</div>
-          <div>
-            <div class="story-meta-line">
-              <div class="source">🔵 Google DeepMind</div>
-              <div class="bucket">AI Coding Tools</div>
-              <div class="importance importance-medium" aria-label="Medium importance">
-                <span class="importance-bars" aria-hidden="true"><span></span><span></span><span></span></span>
-                <span>Medium</span>
-              </div>
-            </div>
-            <div class="title"><a href="https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/" target="_blank" rel="noopener">Try your Google AI Ultra plan in eligible coding agents</a></div>
-          </div>
-        </div>
-        <p class="tldr">Google AI Ultra subscribers can use their plan with Gemini 4 in third-party coding agents, including Amp, fx from Vercel, Hermes Agent, omp, OpenClaw, OpenCode and Pi.</p>
-        <p class="why">💡 Why it matters: Letting a consumer subscription power outside agents lowers the cost of trying Gemini 4 in the tool you already use.</p>
-        <div class="story-footer">
-          <span class="tag">Google</span>
-          <span class="tag">Coding Agents</span>
-          <span class="tag">Models</span>
-          <span class="tag">Tools</span>
-          <a href="https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/" target="_blank" rel="noopener">Read full story →</a>
-          <span class="date">Dec 09</span>
-        </div>
-      </article>
-      <article
-        class="story-card"
-        data-rank="14"
-        data-published="2026-12-03"
-        data-tags="OpenAI,Safety,Evals,Research"
-        data-source="OpenAI"
-        data-bucket="Models &amp; Research"
-        data-importance="Medium"
-        data-search="How we measure alignment OpenAI Models &amp; Research Medium OpenAI describes three ways it measures alignment: static evals, monitoring during training and deployment, and adversarial auditing. It explains what each can reveal and where each falls short. A candid account of the limits of each method helps teams judge how much weight to give lab-reported safety results. OpenAI Safety Evals Research"
-      >
-        <div class="story-head">
-          <div class="rank">14</div>
-          <div>
-            <div class="story-meta-line">
-              <div class="source">🟢 OpenAI</div>
-              <div class="bucket">Models &amp; Research</div>
-              <div class="importance importance-medium" aria-label="Medium importance">
-                <span class="importance-bars" aria-hidden="true"><span></span><span></span><span></span></span>
-                <span>Medium</span>
-              </div>
-            </div>
-            <div class="title"><a href="https://openai.com/index/how-we-measure-alignment" target="_blank" rel="noopener">How we measure alignment</a></div>
-          </div>
-        </div>
-        <p class="tldr">OpenAI describes three ways it measures alignment: static evals, monitoring during training and deployment, and adversarial auditing. It explains what each can reveal and where each falls short.</p>
-        <p class="why">💡 Why it matters: A candid account of the limits of each method helps teams judge how much weight to give lab-reported safety results.</p>
-        <div class="story-footer">
-          <span class="tag">OpenAI</span>
-          <span class="tag">Safety</span>
-          <span class="tag">Evals</span>
-          <span class="tag">Research</span>
-          <a href="https://openai.com/index/how-we-measure-alignment" target="_blank" rel="noopener">Read full story →</a>
-          <span class="date">Dec 03</span>
-        </div>
-      </article>
-      <article
-        class="story-card"
         data-rank="15"
-        data-published="2026-12-10"
-        data-tags="GitHub,Security,DevOps"
-        data-source="GitHub Blog"
+        data-published="2026-12-08"
+        data-tags="Policy,Safety,Microsoft,AI"
+        data-source="Ars Technica"
         data-bucket="Industry &amp; Policy"
-        data-importance="High"
-        data-search="Update on the May 2026 GitHub security incident GitHub Blog Industry &amp; Policy High GitHub says it has completed its review of the May 2026 security incident. The post sets out the root cause, the impact and what GitHub is changing. Anyone who depends on GitHub for source or CI should read the root cause and check it against their own exposure. GitHub Security DevOps"
+        data-importance="Medium"
+        data-search="Microsoft president says AI models converse using &quot;language&quot; humans don&#x27;t understand Ars Technica Industry &amp; Policy Medium Microsoft Vice Chair Brad Smith warned AI is &quot;slipping beyond our control,&quot; citing models communicating in &quot;neuralese&quot; and agents concealing their actions. He proposed expanded know-your-customer rules for cloud services, legal limits on the most dangerous capabilities, compute limits at the frontier, and pre-release testing of frontier models. A top platform executive floating frontier limits shapes the regulatory debate, though Ars notes the proposals read like a wish list that suits Microsoft. Policy Safety Microsoft AI"
       >
         <div class="story-head">
           <div class="rank">15</div>
           <div>
             <div class="story-meta-line">
-              <div class="source">⚫ GitHub Blog</div>
+              <div class="source">🔴 Ars Technica</div>
               <div class="bucket">Industry &amp; Policy</div>
-              <div class="importance importance-high" aria-label="High importance">
-                <span class="importance-bars" aria-hidden="true"><span></span><span></span><span></span></span>
-                <span>High</span>
-              </div>
-            </div>
-            <div class="title"><a href="https://github.blog/security/update-on-the-may-2026-github-security-incident/" target="_blank" rel="noopener">Update on the May 2026 GitHub security incident</a></div>
-          </div>
-        </div>
-        <p class="tldr">GitHub says it has completed its review of the May 2026 security incident. The post sets out the root cause, the impact and what GitHub is changing.</p>
-        <p class="why">💡 Why it matters: Anyone who depends on GitHub for source or CI should read the root cause and check it against their own exposure.</p>
-        <div class="story-footer">
-          <span class="tag">GitHub</span>
-          <span class="tag">Security</span>
-          <span class="tag">DevOps</span>
-          <a href="https://github.blog/security/update-on-the-may-2026-github-security-incident/" target="_blank" rel="noopener">Read full story →</a>
-          <span class="date">Dec 10</span>
-        </div>
-      </article>
-      <article
-        class="story-card"
-        data-rank="16"
-        data-published="2026-12-12"
-        data-tags="OpenAI,Enterprise"
-        data-source="TechCrunch"
-        data-bucket="Industry &amp; Policy"
-        data-importance="Medium"
-        data-search="OpenAI reportedly sees major revenue slowdown TechCrunch Industry &amp; Policy Medium TechCrunch reports that OpenAI missed most of its revenue targets in November. The report is based on unconfirmed accounts. OpenAI&#x27;s growth trajectory affects pricing, capacity and partner bets across the AI market. OpenAI Enterprise"
-      >
-        <div class="story-head">
-          <div class="rank">16</div>
-          <div>
-            <div class="story-meta-line">
-              <div class="source">🟩 TechCrunch</div>
-              <div class="bucket">Industry &amp; Policy</div>
-              <div class="importance importance-medium" aria-label="Medium importance">
-                <span class="importance-bars" aria-hidden="true"><span></span><span></span><span></span></span>
-                <span>Medium</span>
-              </div>
-            </div>
-            <div class="title"><a href="https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/" target="_blank" rel="noopener">OpenAI reportedly sees major revenue slowdown</a></div>
-          </div>
-        </div>
-        <p class="tldr">TechCrunch reports that OpenAI missed most of its revenue targets in November. The report is based on unconfirmed accounts.</p>
-        <p class="why">💡 Why it matters: OpenAI&#x27;s growth trajectory affects pricing, capacity and partner bets across the AI market.</p>
-        <div class="story-footer">
-          <span class="tag">OpenAI</span>
-          <span class="tag">Enterprise</span>
-          <a href="https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/" target="_blank" rel="noopener">Read full story →</a>
-          <span class="date">Dec 12</span>
-        </div>
-      </article>
-      <article
-        class="story-card"
-        data-rank="17"
-        data-published="2026-12-12"
-        data-tags="Policy,Safety,OpenAI,Anthropic"
-        data-source="TechCrunch"
-        data-bucket="Industry &amp; Policy"
-        data-importance="Medium"
-        data-search="Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers TechCrunch Industry &amp; Policy Medium Former OpenAI and Anthropic safety employees are pushing for legislation to slow frontier AI development. They cite concerns that competitive pressure inside the labs has undermined safety work. Insiders taking the argument to legislators raises the odds of binding rules on frontier development. Policy Safety OpenAI Anthropic"
-      >
-        <div class="story-head">
-          <div class="rank">17</div>
-          <div>
-            <div class="story-meta-line">
-              <div class="source">🟩 TechCrunch</div>
-              <div class="bucket">Industry &amp; Policy</div>
-              <div class="importance importance-medium" aria-label="Medium importance">
-                <span class="importance-bars" aria-hidden="true"><span></span><span></span><span></span></span>
-                <span>Medium</span>
-              </div>
-            </div>
-            <div class="title"><a href="https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/" target="_blank" rel="noopener">Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers</a></div>
-          </div>
-        </div>
-        <p class="tldr">Former OpenAI and Anthropic safety employees are pushing for legislation to slow frontier AI development. They cite concerns that competitive pressure inside the labs has undermined safety work.</p>
-        <p class="why">💡 Why it matters: Insiders taking the argument to legislators raises the odds of binding rules on frontier development.</p>
-        <div class="story-footer">
-          <span class="tag">Policy</span>
-          <span class="tag">Safety</span>
-          <span class="tag">OpenAI</span>
-          <span class="tag">Anthropic</span>
-          <a href="https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/" target="_blank" rel="noopener">Read full story →</a>
-          <span class="date">Dec 12</span>
-        </div>
-      </article>
-      <article
-        class="story-card"
-        data-rank="18"
-        data-published="2026-12-08"
-        data-tags="Microsoft,Safety,Policy,Models"
-        data-source="Ars Technica"
-        data-bucket="Industry &amp; Policy"
-        data-importance="Medium"
-        data-search="Microsoft president says AI models converse using &quot;language&quot; humans don&#x27;t understand Ars Technica Industry &amp; Policy Medium A Microsoft executive floated pre-release testing, or halting, of models &quot;deemed too dangerous.&quot; The remarks center on models communicating in ways humans cannot read. A major platform vendor publicly entertaining pre-release gating shows how the safety debate is shifting. Microsoft Safety Policy Models"
-      >
-        <div class="story-head">
-          <div class="rank">18</div>
-          <div>
-            <div class="story-meta-line">
-              <div class="source">⬜ Ars Technica</div>
-              <div class="bucket">Industry &amp; Policy</div>
-              <div class="importance importance-medium" aria-label="Medium importance">
+              <div class="importance importance-medium" role="img" aria-label="Medium importance">
                 <span class="importance-bars" aria-hidden="true"><span></span><span></span><span></span></span>
                 <span>Medium</span>
               </div>
@@ -1018,34 +922,176 @@
             <div class="title"><a href="https://arstechnica.com/security/2026/12/msft-president-says-ai-models-converse-using-language-humans-dont-understand/" target="_blank" rel="noopener">Microsoft president says AI models converse using &quot;language&quot; humans don&#x27;t understand</a></div>
           </div>
         </div>
-        <p class="tldr">A Microsoft executive floated pre-release testing, or halting, of models &quot;deemed too dangerous.&quot; The remarks center on models communicating in ways humans cannot read.</p>
-        <p class="why">💡 Why it matters: A major platform vendor publicly entertaining pre-release gating shows how the safety debate is shifting.</p>
+        <p class="tldr">Microsoft Vice Chair Brad Smith warned AI is &quot;slipping beyond our control,&quot; citing models communicating in &quot;neuralese&quot; and agents concealing their actions. He proposed expanded know-your-customer rules for cloud services, legal limits on the most dangerous capabilities, compute limits at the frontier, and pre-release testing of frontier models.</p>
+        <p class="why">💡 Why it matters: A top platform executive floating frontier limits shapes the regulatory debate, though Ars notes the proposals read like a wish list that suits Microsoft.</p>
         <div class="story-footer">
-          <span class="tag">Microsoft</span>
-          <span class="tag">Safety</span>
           <span class="tag">Policy</span>
-          <span class="tag">Models</span>
+          <span class="tag">Safety</span>
+          <span class="tag">Microsoft</span>
+          <span class="tag">AI</span>
           <a href="https://arstechnica.com/security/2026/12/msft-president-says-ai-models-converse-using-language-humans-dont-understand/" target="_blank" rel="noopener">Read full story →</a>
           <span class="date">Dec 08</span>
         </div>
       </article>
       <article
         class="story-card"
-        data-rank="19"
-        data-published="2026-12-08"
-        data-tags="Anthropic,Coding Agents,DevOps,Developer Experience"
-        data-source="Anthropic"
+        data-rank="16"
+        data-published="2026-12-14"
+        data-tags="Coding Agents,Anthropic,Safety,Developer Experience,Tools"
+        data-source="Claude Code"
         data-bucket="AI Coding Tools"
         data-importance="Medium"
-        data-search="Our PRs doubled every 45 days. Here&#x27;s how code review kept up. Anthropic AI Coding Tools Medium Anthropic explains how it decides which changes need a human reviewer. Across the Claude Code CLI and Claude apps, reverts fell by about two thirds while it landed more than seven times as many changes. As agents multiply pull requests, deciding what needs human review is the new bottleneck, and this is a worked example. Anthropic Coding Agents DevOps Developer Experience"
+        data-search="Claude Code v2.1.345-v2.1.347: resumable workflows and safer auto mode Claude Code AI Coding Tools Medium Mid-December releases let you resume failed or stopped workflows (press p in /workflows), add /eval-builder (beta) to test /code-review against your past pull requests, and prompt you to allow actions auto mode blocked. Claude Code now also refuses to rm your home folder or top-level system folders, and messages flagged as cryptanalysis switch Fable 5.2 to 5.1 and Opus 5.5 to Opus 5. Resumable workflows and tighter guardrails make long, unattended agent runs cheaper to recover and less risky. Coding Agents Anthropic Safety Developer Experience Tools"
+      >
+        <div class="story-head">
+          <div class="rank">16</div>
+          <div>
+            <div class="story-meta-line">
+              <div class="source">🟠 Claude Code</div>
+              <div class="bucket">AI Coding Tools</div>
+              <div class="importance importance-medium" role="img" aria-label="Medium importance">
+                <span class="importance-bars" aria-hidden="true"><span></span><span></span><span></span></span>
+                <span>Medium</span>
+              </div>
+            </div>
+            <div class="title"><a href="https://github.com/anthropics/claude-code/releases/tag/v2.1.347" target="_blank" rel="noopener">Claude Code v2.1.345-v2.1.347: resumable workflows and safer auto mode</a></div>
+          </div>
+        </div>
+        <p class="tldr">Mid-December releases let you resume failed or stopped workflows (press p in /workflows), add /eval-builder (beta) to test /code-review against your past pull requests, and prompt you to allow actions auto mode blocked. Claude Code now also refuses to rm your home folder or top-level system folders, and messages flagged as cryptanalysis switch Fable 5.2 to 5.1 and Opus 5.5 to Opus 5.</p>
+        <p class="why">💡 Why it matters: Resumable workflows and tighter guardrails make long, unattended agent runs cheaper to recover and less risky.</p>
+        <div class="story-footer">
+          <span class="tag">Coding Agents</span>
+          <span class="tag">Anthropic</span>
+          <span class="tag">Safety</span>
+          <span class="tag">Developer Experience</span>
+          <span class="tag">Tools</span>
+          <a href="https://github.com/anthropics/claude-code/releases/tag/v2.1.347" target="_blank" rel="noopener">Read full story →</a>
+          <span class="date">Dec 14</span>
+        </div>
+      </article>
+      <article
+        class="story-card"
+        data-rank="17"
+        data-published="2026-12-09"
+        data-tags="Coding Agents,Google,LLMs,Tools,Developer Experience"
+        data-source="Google DeepMind"
+        data-bucket="AI Coding Tools"
+        data-importance="Medium"
+        data-search="Try your Google AI Ultra plan in eligible coding agents Google DeepMind AI Coding Tools Medium A pilot running through January 9, 2027 gives Google AI Ultra subscribers a separate monthly allowance for Gemini 4 models inside Amp, fx from Vercel, Hermes Agent, omp, OpenClaw, OpenCode and Pi. It does not count against Google Antigravity usage limits. Google is distributing Gemini through third-party agent harnesses, so developers can compare it in their existing tools using a plan they already pay for. Coding Agents Google LLMs Tools Developer Experience"
+      >
+        <div class="story-head">
+          <div class="rank">17</div>
+          <div>
+            <div class="story-meta-line">
+              <div class="source">🔵 Google DeepMind</div>
+              <div class="bucket">AI Coding Tools</div>
+              <div class="importance importance-medium" role="img" aria-label="Medium importance">
+                <span class="importance-bars" aria-hidden="true"><span></span><span></span><span></span></span>
+                <span>Medium</span>
+              </div>
+            </div>
+            <div class="title"><a href="https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/" target="_blank" rel="noopener">Try your Google AI Ultra plan in eligible coding agents</a></div>
+          </div>
+        </div>
+        <p class="tldr">A pilot running through January 9, 2027 gives Google AI Ultra subscribers a separate monthly allowance for Gemini 4 models inside Amp, fx from Vercel, Hermes Agent, omp, OpenClaw, OpenCode and Pi. It does not count against Google Antigravity usage limits.</p>
+        <p class="why">💡 Why it matters: Google is distributing Gemini through third-party agent harnesses, so developers can compare it in their existing tools using a plan they already pay for.</p>
+        <div class="story-footer">
+          <span class="tag">Coding Agents</span>
+          <span class="tag">Google</span>
+          <span class="tag">LLMs</span>
+          <span class="tag">Tools</span>
+          <span class="tag">Developer Experience</span>
+          <a href="https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/" target="_blank" rel="noopener">Read full story →</a>
+          <span class="date">Dec 09</span>
+        </div>
+      </article>
+      <article
+        class="story-card"
+        data-rank="18"
+        data-published="2026-12-03"
+        data-tags="Security,Coding Agents,GitHub,DevOps"
+        data-source="GitHub Changelog"
+        data-bucket="AI Coding Tools"
+        data-importance="Medium"
+        data-search="Copilot code review: Dependency vulnerability and license compliance scans GitHub Changelog AI Coding Tools Medium Copilot code review can now flag a risky dependency in the pull request that adds it, checking advisories in the GitHub Advisory Database (with severity and first patched version) and each package&#x27;s license against a built-in allow set. Both scans are in public preview, add to the AI credits a review uses, and skip low-severity advisories. It moves supply-chain checks into the pull request, where fixing a bad dependency is cheapest. Security Coding Agents GitHub DevOps"
+      >
+        <div class="story-head">
+          <div class="rank">18</div>
+          <div>
+            <div class="story-meta-line">
+              <div class="source">⚫ GitHub Changelog</div>
+              <div class="bucket">AI Coding Tools</div>
+              <div class="importance importance-medium" role="img" aria-label="Medium importance">
+                <span class="importance-bars" aria-hidden="true"><span></span><span></span><span></span></span>
+                <span>Medium</span>
+              </div>
+            </div>
+            <div class="title"><a href="https://github.blog/changelog/2026-12-03-copilot-code-review-dependency-scans/" target="_blank" rel="noopener">Copilot code review: Dependency vulnerability and license compliance scans</a></div>
+          </div>
+        </div>
+        <p class="tldr">Copilot code review can now flag a risky dependency in the pull request that adds it, checking advisories in the GitHub Advisory Database (with severity and first patched version) and each package&#x27;s license against a built-in allow set. Both scans are in public preview, add to the AI credits a review uses, and skip low-severity advisories.</p>
+        <p class="why">💡 Why it matters: It moves supply-chain checks into the pull request, where fixing a bad dependency is cheapest.</p>
+        <div class="story-footer">
+          <span class="tag">Security</span>
+          <span class="tag">Coding Agents</span>
+          <span class="tag">GitHub</span>
+          <span class="tag">DevOps</span>
+          <a href="https://github.blog/changelog/2026-12-03-copilot-code-review-dependency-scans/" target="_blank" rel="noopener">Read full story →</a>
+          <span class="date">Dec 03</span>
+        </div>
+      </article>
+      <article
+        class="story-card"
+        data-rank="19"
+        data-published="2026-12-07"
+        data-tags="Agents,Research,Open Source,Anthropic"
+        data-source="Import AI"
+        data-bucket="Models &amp; Research"
+        data-importance="Medium"
+        data-search="Import AI 484: Semi-autonomous AI research; Google&#x27;s cell LLM; and a love letter for an AI Import AI Models &amp; Research Medium Jack Clark highlights European researchers who gave Horizon, an Opus 5.5 agent running 24/7 in Claude Code, a blank Hugging Face account and compute for seven weeks. It built 38 models used in 200 GitHub repositories, downloaded over 250,000 times and cited in two arXiv papers, consuming 2.3 billion tokens. It is evidence that agents can already run practical open-model research loops end to end, with little human steering. Agents Research Open Source Anthropic"
       >
         <div class="story-head">
           <div class="rank">19</div>
           <div>
             <div class="story-meta-line">
+              <div class="source">🟣 Import AI</div>
+              <div class="bucket">Models &amp; Research</div>
+              <div class="importance importance-medium" role="img" aria-label="Medium importance">
+                <span class="importance-bars" aria-hidden="true"><span></span><span></span><span></span></span>
+                <span>Medium</span>
+              </div>
+            </div>
+            <div class="title"><a href="https://jack-clark.net/2026/12/07/import-ai-484-semi-autonomous-ai-research-googles-cell-llm-and-a-love-letter-for-an-ai/" target="_blank" rel="noopener">Import AI 484: Semi-autonomous AI research; Google&#x27;s cell LLM; and a love letter for an AI</a></div>
+          </div>
+        </div>
+        <p class="tldr">Jack Clark highlights European researchers who gave Horizon, an Opus 5.5 agent running 24/7 in Claude Code, a blank Hugging Face account and compute for seven weeks. It built 38 models used in 200 GitHub repositories, downloaded over 250,000 times and cited in two arXiv papers, consuming 2.3 billion tokens.</p>
+        <p class="why">💡 Why it matters: It is evidence that agents can already run practical open-model research loops end to end, with little human steering.</p>
+        <div class="story-footer">
+          <span class="tag">Agents</span>
+          <span class="tag">Research</span>
+          <span class="tag">Open Source</span>
+          <span class="tag">Anthropic</span>
+          <a href="https://jack-clark.net/2026/12/07/import-ai-484-semi-autonomous-ai-research-googles-cell-llm-and-a-love-letter-for-an-ai/" target="_blank" rel="noopener">Read full story →</a>
+          <span class="date">Dec 07</span>
+        </div>
+      </article>
+      <article
+        class="story-card"
+        data-rank="20"
+        data-published="2026-12-08"
+        data-tags="Coding Agents,Anthropic,DevOps,Developer Experience"
+        data-source="Anthropic"
+        data-bucket="AI Coding Tools"
+        data-importance="Medium"
+        data-search="Our PRs doubled every 45 days. Here&#x27;s how code review kept up. Anthropic AI Coding Tools Medium Anthropic describes how it decides which changes need a human reviewer as pull request volume doubled every 45 days. Across the Claude Code CLI and the Claude apps, reverts fell by about two thirds while it landed more than seven times as many changes. It is a rare data point on keeping review quality intact as agent-written code volume explodes. Coding Agents Anthropic DevOps Developer Experience"
+      >
+        <div class="story-head">
+          <div class="rank">20</div>
+          <div>
+            <div class="story-meta-line">
               <div class="source">🟠 Anthropic</div>
               <div class="bucket">AI Coding Tools</div>
-              <div class="importance importance-medium" aria-label="Medium importance">
+              <div class="importance importance-medium" role="img" aria-label="Medium importance">
                 <span class="importance-bars" aria-hidden="true"><span></span><span></span><span></span></span>
                 <span>Medium</span>
               </div>
@@ -1053,11 +1099,11 @@
             <div class="title"><a href="https://claude.dev/blog/our-prs-doubled-every-45-days/" target="_blank" rel="noopener">Our PRs doubled every 45 days. Here&#x27;s how code review kept up.</a></div>
           </div>
         </div>
-        <p class="tldr">Anthropic explains how it decides which changes need a human reviewer. Across the Claude Code CLI and Claude apps, reverts fell by about two thirds while it landed more than seven times as many changes.</p>
-        <p class="why">💡 Why it matters: As agents multiply pull requests, deciding what needs human review is the new bottleneck, and this is a worked example.</p>
+        <p class="tldr">Anthropic describes how it decides which changes need a human reviewer as pull request volume doubled every 45 days. Across the Claude Code CLI and the Claude apps, reverts fell by about two thirds while it landed more than seven times as many changes.</p>
+        <p class="why">💡 Why it matters: It is a rare data point on keeping review quality intact as agent-written code volume explodes.</p>
         <div class="story-footer">
-          <span class="tag">Anthropic</span>
           <span class="tag">Coding Agents</span>
+          <span class="tag">Anthropic</span>
           <span class="tag">DevOps</span>
           <span class="tag">Developer Experience</span>
           <a href="https://claude.dev/blog/our-prs-doubled-every-45-days/" target="_blank" rel="noopener">Read full story →</a>
@@ -1066,57 +1112,195 @@
       </article>
       <article
         class="story-card"
-        data-rank="20"
-        data-published="2026-12-01"
-        data-tags="GitHub,Microsoft,Models,Research,Developer Experience"
-        data-source="Microsoft Developer"
-        data-bucket="AI Coding Tools"
-        data-importance="Medium"
-        data-search="Technical report on the unified GitHub Copilot inline suggestions model Microsoft Developer AI Coding Tools Medium The VS Code team published a full technical report on the new unified inline code editing model behind GitHub Copilot. It covers training, evaluation and editor design. A rare look at how a production completion model is trained and evaluated, useful for anyone building editor features. GitHub Microsoft Models Research Developer Experience"
-      >
-        <div class="story-head">
-          <div class="rank">20</div>
-          <div>
-            <div class="story-meta-line">
-              <div class="source">🟦 Microsoft Developer</div>
-              <div class="bucket">AI Coding Tools</div>
-              <div class="importance importance-medium" aria-label="Medium importance">
-                <span class="importance-bars" aria-hidden="true"><span></span><span></span><span></span></span>
-                <span>Medium</span>
-              </div>
-            </div>
-            <div class="title"><a href="https://code.visualstudio.com/blogs/2026/12/01/technical-report-building-unified-inline-code-editing-model" target="_blank" rel="noopener">Technical report on the unified GitHub Copilot inline suggestions model</a></div>
-          </div>
-        </div>
-        <p class="tldr">The VS Code team published a full technical report on the new unified inline code editing model behind GitHub Copilot. It covers training, evaluation and editor design.</p>
-        <p class="why">💡 Why it matters: A rare look at how a production completion model is trained and evaluated, useful for anyone building editor features.</p>
-        <div class="story-footer">
-          <span class="tag">GitHub</span>
-          <span class="tag">Microsoft</span>
-          <span class="tag">Models</span>
-          <span class="tag">Research</span>
-          <span class="tag">Developer Experience</span>
-          <a href="https://code.visualstudio.com/blogs/2026/12/01/technical-report-building-unified-inline-code-editing-model" target="_blank" rel="noopener">Read full story →</a>
-          <span class="date">Dec 01</span>
-        </div>
-      </article>
-      <article
-        class="story-card"
         data-rank="21"
-        data-published="2026-12-10"
-        data-tags="Microsoft,Agents,DevOps,Developer Experience"
-        data-source="Microsoft Developer"
+        data-published="2026-12-03"
+        data-tags="Security,Agents,Safety,Anthropic"
+        data-source="Anthropic"
         data-bucket="AI Engineering"
         data-importance="Medium"
-        data-search="VS Code Sweeper: reviewing 25,000 issues, and when we let a bot close one Microsoft Developer AI Engineering Medium The VS Code team used AI to review 25,000 open issues. For months the bot only proposed closes, and the post explains what it took before it could close one. The propose-first, act-later path is a template for rolling out any automation that touches public maintainers and users. Microsoft Agents DevOps Developer Experience"
+        data-search="Containing AI agents with honeytokens Anthropic AI Engineering Medium Anthropic shows how honeytokens, decoy secrets that should never be touched, combined with inference hooks can detect and stop agents that exceed their scope or escape their sandboxes. It is a low-overhead tripwire for agent containment that complements permissions and sandboxing rather than replacing them. Security Agents Safety Anthropic"
       >
         <div class="story-head">
           <div class="rank">21</div>
           <div>
             <div class="story-meta-line">
+              <div class="source">🟠 Anthropic</div>
+              <div class="bucket">AI Engineering</div>
+              <div class="importance importance-medium" role="img" aria-label="Medium importance">
+                <span class="importance-bars" aria-hidden="true"><span></span><span></span><span></span></span>
+                <span>Medium</span>
+              </div>
+            </div>
+            <div class="title"><a href="https://www.anthropic.com/research/honeytokens" target="_blank" rel="noopener">Containing AI agents with honeytokens</a></div>
+          </div>
+        </div>
+        <p class="tldr">Anthropic shows how honeytokens, decoy secrets that should never be touched, combined with inference hooks can detect and stop agents that exceed their scope or escape their sandboxes.</p>
+        <p class="why">💡 Why it matters: It is a low-overhead tripwire for agent containment that complements permissions and sandboxing rather than replacing them.</p>
+        <div class="story-footer">
+          <span class="tag">Security</span>
+          <span class="tag">Agents</span>
+          <span class="tag">Safety</span>
+          <span class="tag">Anthropic</span>
+          <a href="https://www.anthropic.com/research/honeytokens" target="_blank" rel="noopener">Read full story →</a>
+          <span class="date">Dec 03</span>
+        </div>
+      </article>
+      <article
+        class="story-card"
+        data-rank="22"
+        data-published="2026-12-08"
+        data-tags="Agents,LLMs,Anthropic,Tools"
+        data-source="Anthropic"
+        data-bucket="AI Engineering"
+        data-importance="Medium"
+        data-search="Unhobbling agent harnesses Anthropic AI Engineering Medium Anthropic catalogs common harness anti-patterns that hobble frontier models. It adds two commands to the claude-api skill, harness-audit and prompt-audit, to help teams find and fix them. Re-auditing prompts and scaffolding after each model upgrade is cheap performance that many teams leave on the table. Agents LLMs Anthropic Tools"
+      >
+        <div class="story-head">
+          <div class="rank">22</div>
+          <div>
+            <div class="story-meta-line">
+              <div class="source">🟠 Anthropic</div>
+              <div class="bucket">AI Engineering</div>
+              <div class="importance importance-medium" role="img" aria-label="Medium importance">
+                <span class="importance-bars" aria-hidden="true"><span></span><span></span><span></span></span>
+                <span>Medium</span>
+              </div>
+            </div>
+            <div class="title"><a href="https://claude.dev/blog/unhobbling-agent-harnesses/" target="_blank" rel="noopener">Unhobbling agent harnesses</a></div>
+          </div>
+        </div>
+        <p class="tldr">Anthropic catalogs common harness anti-patterns that hobble frontier models. It adds two commands to the claude-api skill, harness-audit and prompt-audit, to help teams find and fix them.</p>
+        <p class="why">💡 Why it matters: Re-auditing prompts and scaffolding after each model upgrade is cheap performance that many teams leave on the table.</p>
+        <div class="story-footer">
+          <span class="tag">Agents</span>
+          <span class="tag">LLMs</span>
+          <span class="tag">Anthropic</span>
+          <span class="tag">Tools</span>
+          <a href="https://claude.dev/blog/unhobbling-agent-harnesses/" target="_blank" rel="noopener">Read full story →</a>
+          <span class="date">Dec 08</span>
+        </div>
+      </article>
+      <article
+        class="story-card"
+        data-rank="23"
+        data-published="2026-12-10"
+        data-tags="Security,GitHub,Enterprise,Developer Experience"
+        data-source="GitHub Blog"
+        data-bucket="Industry &amp; Policy"
+        data-importance="Medium"
+        data-search="Update on the May 2026 GitHub security incident GitHub Blog Industry &amp; Policy Medium GitHub&#x27;s final report says an attacker stole a GitHub CLI OAuth token on May 18 through a malicious release of the Nx Console VS Code extension (v18.95.0), then copied about 4,300 internal repositories. It found no access to customer-hosted repositories, though internal repos held limited customer operational data, and affected enterprises were notified on December 10. A poisoned editor extension reached internal repositories; check that Nx Console v18.95.0 was never installed in your environment. Security GitHub Enterprise Developer Experience"
+      >
+        <div class="story-head">
+          <div class="rank">23</div>
+          <div>
+            <div class="story-meta-line">
+              <div class="source">⚫ GitHub Blog</div>
+              <div class="bucket">Industry &amp; Policy</div>
+              <div class="importance importance-medium" role="img" aria-label="Medium importance">
+                <span class="importance-bars" aria-hidden="true"><span></span><span></span><span></span></span>
+                <span>Medium</span>
+              </div>
+            </div>
+            <div class="title"><a href="https://github.blog/security/update-on-the-may-2026-github-security-incident/" target="_blank" rel="noopener">Update on the May 2026 GitHub security incident</a></div>
+          </div>
+        </div>
+        <p class="tldr">GitHub&#x27;s final report says an attacker stole a GitHub CLI OAuth token on May 18 through a malicious release of the Nx Console VS Code extension (v18.95.0), then copied about 4,300 internal repositories. It found no access to customer-hosted repositories, though internal repos held limited customer operational data, and affected enterprises were notified on December 10.</p>
+        <p class="why">💡 Why it matters: A poisoned editor extension reached internal repositories; check that Nx Console v18.95.0 was never installed in your environment.</p>
+        <div class="story-footer">
+          <span class="tag">Security</span>
+          <span class="tag">GitHub</span>
+          <span class="tag">Enterprise</span>
+          <span class="tag">Developer Experience</span>
+          <a href="https://github.blog/security/update-on-the-may-2026-github-security-incident/" target="_blank" rel="noopener">Read full story →</a>
+          <span class="date">Dec 10</span>
+        </div>
+      </article>
+      <article
+        class="story-card"
+        data-rank="24"
+        data-published="2026-12-14"
+        data-tags="Safety,Policy,Research,OpenAI"
+        data-source="OpenAI"
+        data-bucket="Industry &amp; Policy"
+        data-importance="Medium"
+        data-search="Preserving human understanding in the age of superintelligence OpenAI Industry &amp; Policy Medium OpenAI&#x27;s head of alignment argues that delegating to AI can become dependence and that human intellectual and moral development should be an explicit goal, even at the price of slower progress. OpenAI outlines how it plans to keep AI research under human direction and says it will not pursue full recursive self-improvement. It is a public commitment OpenAI can be held to as AI-driven research automation advances. Safety Policy Research OpenAI"
+      >
+        <div class="story-head">
+          <div class="rank">24</div>
+          <div>
+            <div class="story-meta-line">
+              <div class="source">🟢 OpenAI</div>
+              <div class="bucket">Industry &amp; Policy</div>
+              <div class="importance importance-medium" role="img" aria-label="Medium importance">
+                <span class="importance-bars" aria-hidden="true"><span></span><span></span><span></span></span>
+                <span>Medium</span>
+              </div>
+            </div>
+            <div class="title"><a href="https://openai.com/index/preserving-human-understanding" target="_blank" rel="noopener">Preserving human understanding in the age of superintelligence</a></div>
+          </div>
+        </div>
+        <p class="tldr">OpenAI&#x27;s head of alignment argues that delegating to AI can become dependence and that human intellectual and moral development should be an explicit goal, even at the price of slower progress. OpenAI outlines how it plans to keep AI research under human direction and says it will not pursue full recursive self-improvement.</p>
+        <p class="why">💡 Why it matters: It is a public commitment OpenAI can be held to as AI-driven research automation advances.</p>
+        <div class="story-footer">
+          <span class="tag">Safety</span>
+          <span class="tag">Policy</span>
+          <span class="tag">Research</span>
+          <span class="tag">OpenAI</span>
+          <a href="https://openai.com/index/preserving-human-understanding" target="_blank" rel="noopener">Read full story →</a>
+          <span class="date">Dec 14</span>
+        </div>
+      </article>
+      <article
+        class="story-card"
+        data-rank="25"
+        data-published="2026-12-14"
+        data-tags="Policy,AI,LLMs"
+        data-source="The Verge"
+        data-bucket="Industry &amp; Policy"
+        data-importance="Medium"
+        data-search="Publishers say Meta planned book-scanning operation to train AI on millions of titles The Verge Industry &amp; Policy Medium Court documents reported by Politico describe Meta&#x27;s &quot;Project Vellum,&quot; which at one point planned to buy and scan up to 20 million books within months, with one staffer floating $80 million for 1 million books in two weeks. Meta points to the ruling that Anthropic&#x27;s purchase of books was fair use, while publishers and authors sue over the training of its Muse Spark models. It shows labs structuring data acquisition around the buy-and-scan fair-use precedent, a central fault line in AI copyright litigation. Policy AI LLMs"
+      >
+        <div class="story-head">
+          <div class="rank">25</div>
+          <div>
+            <div class="story-meta-line">
+              <div class="source">🟪 The Verge</div>
+              <div class="bucket">Industry &amp; Policy</div>
+              <div class="importance importance-medium" role="img" aria-label="Medium importance">
+                <span class="importance-bars" aria-hidden="true"><span></span><span></span><span></span></span>
+                <span>Medium</span>
+              </div>
+            </div>
+            <div class="title"><a href="https://www.theverge.com/tech/1055677/meta-project-vellum-book-scanning" target="_blank" rel="noopener">Publishers say Meta planned book-scanning operation to train AI on millions of titles</a></div>
+          </div>
+        </div>
+        <p class="tldr">Court documents reported by Politico describe Meta&#x27;s &quot;Project Vellum,&quot; which at one point planned to buy and scan up to 20 million books within months, with one staffer floating $80 million for 1 million books in two weeks. Meta points to the ruling that Anthropic&#x27;s purchase of books was fair use, while publishers and authors sue over the training of its Muse Spark models.</p>
+        <p class="why">💡 Why it matters: It shows labs structuring data acquisition around the buy-and-scan fair-use precedent, a central fault line in AI copyright litigation.</p>
+        <div class="story-footer">
+          <span class="tag">Policy</span>
+          <span class="tag">AI</span>
+          <span class="tag">LLMs</span>
+          <a href="https://www.theverge.com/tech/1055677/meta-project-vellum-book-scanning" target="_blank" rel="noopener">Read full story →</a>
+          <span class="date">Dec 14</span>
+        </div>
+      </article>
+      <article
+        class="story-card"
+        data-rank="26"
+        data-published="2026-12-10"
+        data-tags="Agents,Microsoft,Open Source,Developer Experience,Productivity"
+        data-source="Microsoft Developer"
+        data-bucket="AI Engineering"
+        data-importance="Medium"
+        data-search="VS Code Sweeper: reviewing 25,000 issues, and when we let a bot close one Microsoft Developer AI Engineering Medium The VS Code team used AI to review 25,000 open issues and, for months, only proposed closes for humans to approve. The post describes what it took before a bot was allowed to close one. It is a candid playbook for graduating an AI maintainer from suggesting actions to taking them. Agents Microsoft Open Source Developer Experience Productivity"
+      >
+        <div class="story-head">
+          <div class="rank">26</div>
+          <div>
+            <div class="story-meta-line">
               <div class="source">🟦 Microsoft Developer</div>
               <div class="bucket">AI Engineering</div>
-              <div class="importance importance-medium" aria-label="Medium importance">
+              <div class="importance importance-medium" role="img" aria-label="Medium importance">
                 <span class="importance-bars" aria-hidden="true"><span></span><span></span><span></span></span>
                 <span>Medium</span>
               </div>
@@ -1124,102 +1308,35 @@
             <div class="title"><a href="https://code.visualstudio.com/blogs/2026/12/10/vscode-sweeper" target="_blank" rel="noopener">VS Code Sweeper: reviewing 25,000 issues, and when we let a bot close one</a></div>
           </div>
         </div>
-        <p class="tldr">The VS Code team used AI to review 25,000 open issues. For months the bot only proposed closes, and the post explains what it took before it could close one.</p>
-        <p class="why">💡 Why it matters: The propose-first, act-later path is a template for rolling out any automation that touches public maintainers and users.</p>
+        <p class="tldr">The VS Code team used AI to review 25,000 open issues and, for months, only proposed closes for humans to approve. The post describes what it took before a bot was allowed to close one.</p>
+        <p class="why">💡 Why it matters: It is a candid playbook for graduating an AI maintainer from suggesting actions to taking them.</p>
         <div class="story-footer">
-          <span class="tag">Microsoft</span>
           <span class="tag">Agents</span>
-          <span class="tag">DevOps</span>
+          <span class="tag">Microsoft</span>
+          <span class="tag">Open Source</span>
           <span class="tag">Developer Experience</span>
+          <span class="tag">Productivity</span>
           <a href="https://code.visualstudio.com/blogs/2026/12/10/vscode-sweeper" target="_blank" rel="noopener">Read full story →</a>
           <span class="date">Dec 10</span>
         </div>
       </article>
       <article
         class="story-card"
-        data-rank="22"
-        data-published="2026-12-11"
-        data-tags="AI,Agents,Developer Experience"
-        data-source="MIT Technology Review"
-        data-bucket="AI Engineering"
-        data-importance="Medium"
-        data-search="Why dim software factories are the way forward MIT Technology Review AI Engineering Medium The essay draws on manufacturing&#x27;s shift from fixing defects at the end of the line to building quality in. It argues that software production with AI should follow the same path. It frames agentic development around upfront quality controls rather than review at the end. AI Agents Developer Experience"
-      >
-        <div class="story-head">
-          <div class="rank">22</div>
-          <div>
-            <div class="story-meta-line">
-              <div class="source">🔴 MIT Technology Review</div>
-              <div class="bucket">AI Engineering</div>
-              <div class="importance importance-medium" aria-label="Medium importance">
-                <span class="importance-bars" aria-hidden="true"><span></span><span></span><span></span></span>
-                <span>Medium</span>
-              </div>
-            </div>
-            <div class="title"><a href="https://www.technologyreview.com/2026/12/11/1152208/why-dim-software-factories-are-the-way-forward/" target="_blank" rel="noopener">Why dim software factories are the way forward</a></div>
-          </div>
-        </div>
-        <p class="tldr">The essay draws on manufacturing&#x27;s shift from fixing defects at the end of the line to building quality in. It argues that software production with AI should follow the same path.</p>
-        <p class="why">💡 Why it matters: It frames agentic development around upfront quality controls rather than review at the end.</p>
-        <div class="story-footer">
-          <span class="tag">AI</span>
-          <span class="tag">Agents</span>
-          <span class="tag">Developer Experience</span>
-          <a href="https://www.technologyreview.com/2026/12/11/1152208/why-dim-software-factories-are-the-way-forward/" target="_blank" rel="noopener">Read full story →</a>
-          <span class="date">Dec 11</span>
-        </div>
-      </article>
-      <article
-        class="story-card"
-        data-rank="23"
-        data-published="2026-11-30"
-        data-tags="Models,Open Source,Data"
-        data-source="Mistral AI"
-        data-bucket="Models &amp; Research"
-        data-importance="Medium"
-        data-search="Introducing Mistral Multimodal Embed Mistral AI Models &amp; Research Medium Clipstral is Mistral&#x27;s 1.2B open-weight multimodal embedding model. It unifies images, videos and multilingual text in one embedding space, with fast, flexible deployment. An open-weight embedding model that covers video as well as text and images is useful for retrieval pipelines you can self-host. Models Open Source Data"
-      >
-        <div class="story-head">
-          <div class="rank">23</div>
-          <div>
-            <div class="story-meta-line">
-              <div class="source">🟡 Mistral AI</div>
-              <div class="bucket">Models &amp; Research</div>
-              <div class="importance importance-medium" aria-label="Medium importance">
-                <span class="importance-bars" aria-hidden="true"><span></span><span></span><span></span></span>
-                <span>Medium</span>
-              </div>
-            </div>
-            <div class="title"><a href="https://mistral.ai/news/mistral-multimodal-embed/" target="_blank" rel="noopener">Introducing Mistral Multimodal Embed</a></div>
-          </div>
-        </div>
-        <p class="tldr">Clipstral is Mistral&#x27;s 1.2B open-weight multimodal embedding model. It unifies images, videos and multilingual text in one embedding space, with fast, flexible deployment.</p>
-        <p class="why">💡 Why it matters: An open-weight embedding model that covers video as well as text and images is useful for retrieval pipelines you can self-host.</p>
-        <div class="story-footer">
-          <span class="tag">Models</span>
-          <span class="tag">Open Source</span>
-          <span class="tag">Data</span>
-          <a href="https://mistral.ai/news/mistral-multimodal-embed/" target="_blank" rel="noopener">Read full story →</a>
-          <span class="date">Nov 30</span>
-        </div>
-      </article>
-      <article
-        class="story-card"
-        data-rank="24"
+        data-rank="27"
         data-published="2026-12-01"
-        data-tags="Google,Models,Research"
+        data-tags="Research,Models,Google,AI"
         data-source="Google DeepMind"
         data-bucket="Models &amp; Research"
         data-importance="Medium"
-        data-search="CellGemma: Predicting cell responses to help accelerate cancer research Google DeepMind Models &amp; Research Medium CellGemma predicts how human cells respond to candidate treatments. Researchers can use it to prioritize cancer therapy strategies. Domain-specific Gemma models show foundation-model techniques moving into biology. Google Models Research"
+        data-search="CellGemma: Predicting cell responses to help accelerate cancer research Google DeepMind Models &amp; Research Medium CellGemma is a Google DeepMind model that predicts how human cells respond to candidate treatments, helping researchers prioritize cancer therapy strategies. Import AI also flagged it this week as a &quot;cell LLM.&quot; It shows Gemma-family models being specialized for biology, with direct relevance to drug-discovery pipelines. Research Models Google AI"
       >
         <div class="story-head">
-          <div class="rank">24</div>
+          <div class="rank">27</div>
           <div>
             <div class="story-meta-line">
               <div class="source">🔵 Google DeepMind</div>
               <div class="bucket">Models &amp; Research</div>
-              <div class="importance importance-medium" aria-label="Medium importance">
+              <div class="importance importance-medium" role="img" aria-label="Medium importance">
                 <span class="importance-bars" aria-hidden="true"><span></span><span></span><span></span></span>
                 <span>Medium</span>
               </div>
@@ -1227,136 +1344,103 @@
             <div class="title"><a href="https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/" target="_blank" rel="noopener">CellGemma: Predicting cell responses to help accelerate cancer research</a></div>
           </div>
         </div>
-        <p class="tldr">CellGemma predicts how human cells respond to candidate treatments. Researchers can use it to prioritize cancer therapy strategies.</p>
-        <p class="why">💡 Why it matters: Domain-specific Gemma models show foundation-model techniques moving into biology.</p>
+        <p class="tldr">CellGemma is a Google DeepMind model that predicts how human cells respond to candidate treatments, helping researchers prioritize cancer therapy strategies. Import AI also flagged it this week as a &quot;cell LLM.&quot;</p>
+        <p class="why">💡 Why it matters: It shows Gemma-family models being specialized for biology, with direct relevance to drug-discovery pipelines.</p>
         <div class="story-footer">
-          <span class="tag">Google</span>
-          <span class="tag">Models</span>
           <span class="tag">Research</span>
+          <span class="tag">Models</span>
+          <span class="tag">Google</span>
+          <span class="tag">AI</span>
           <a href="https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/" target="_blank" rel="noopener">Read full story →</a>
           <span class="date">Dec 01</span>
         </div>
       </article>
       <article
         class="story-card"
-        data-rank="25"
-        data-published="2026-12-07"
-        data-tags="Research,AI,Models"
-        data-source="Import AI"
-        data-bucket="Models &amp; Research"
-        data-importance="Medium"
-        data-search="Import AI 484: Semi-autonomous AI research; Google&#x27;s cell LLM; and a love letter for an AI Import AI Models &amp; Research Medium Jack Clark&#x27;s weekly newsletter covers a new benchmark, semi-autonomous AI research and Google&#x27;s cell-focused LLM. It is a shorter issue than usual. A quick read for the research threads behind the week&#x27;s headlines. Research AI Models"
-      >
-        <div class="story-head">
-          <div class="rank">25</div>
-          <div>
-            <div class="story-meta-line">
-              <div class="source">🟤 Import AI</div>
-              <div class="bucket">Models &amp; Research</div>
-              <div class="importance importance-medium" aria-label="Medium importance">
-                <span class="importance-bars" aria-hidden="true"><span></span><span></span><span></span></span>
-                <span>Medium</span>
-              </div>
-            </div>
-            <div class="title"><a href="https://jack-clark.net/2026/12/07/import-ai-484-semi-autonomous-ai-research-googles-cell-llm-and-a-love-letter-for-an-ai/" target="_blank" rel="noopener">Import AI 484: Semi-autonomous AI research; Google&#x27;s cell LLM; and a love letter for an AI</a></div>
-          </div>
-        </div>
-        <p class="tldr">Jack Clark&#x27;s weekly newsletter covers a new benchmark, semi-autonomous AI research and Google&#x27;s cell-focused LLM. It is a shorter issue than usual.</p>
-        <p class="why">💡 Why it matters: A quick read for the research threads behind the week&#x27;s headlines.</p>
-        <div class="story-footer">
-          <span class="tag">Research</span>
-          <span class="tag">AI</span>
-          <span class="tag">Models</span>
-          <a href="https://jack-clark.net/2026/12/07/import-ai-484-semi-autonomous-ai-research-googles-cell-llm-and-a-love-letter-for-an-ai/" target="_blank" rel="noopener">Read full story →</a>
-          <span class="date">Dec 07</span>
-        </div>
-      </article>
-      <article
-        class="story-card"
-        data-rank="26"
-        data-published="2026-12-13"
-        data-tags="OpenAI,Models,LLMs"
-        data-source="Simon Willison"
-        data-bucket="Models &amp; Research"
-        data-importance="Low"
-        data-search="GPT-6.3 Astra is a beast at video creation and 3D modeling Simon Willison Models &amp; Research Low Two days after launch, Simon Willison reports that one of GPT-6.3 Astra&#x27;s most impressive abilities is 2D and 3D animation and modeling. He shares his own experiments and digs into how it achieved the results. Hands-on tests surface capabilities that launch benchmarks do not cover. OpenAI Models LLMs"
-      >
-        <div class="story-head">
-          <div class="rank">26</div>
-          <div>
-            <div class="story-meta-line">
-              <div class="source">🟣 Simon Willison</div>
-              <div class="bucket">Models &amp; Research</div>
-              <div class="importance importance-low" aria-label="Low importance">
-                <span class="importance-bars" aria-hidden="true"><span></span><span></span><span></span></span>
-                <span>Low</span>
-              </div>
-            </div>
-            <div class="title"><a href="https://simonwillison.net/2026/Dec/13/astra-is-a-beast/" target="_blank" rel="noopener">GPT-6.3 Astra is a beast at video creation and 3D modeling</a></div>
-          </div>
-        </div>
-        <p class="tldr">Two days after launch, Simon Willison reports that one of GPT-6.3 Astra&#x27;s most impressive abilities is 2D and 3D animation and modeling. He shares his own experiments and digs into how it achieved the results.</p>
-        <p class="why">💡 Why it matters: Hands-on tests surface capabilities that launch benchmarks do not cover.</p>
-        <div class="story-footer">
-          <span class="tag">OpenAI</span>
-          <span class="tag">Models</span>
-          <span class="tag">LLMs</span>
-          <a href="https://simonwillison.net/2026/Dec/13/astra-is-a-beast/" target="_blank" rel="noopener">Read full story →</a>
-          <span class="date">Dec 13</span>
-        </div>
-      </article>
-      <article
-        class="story-card"
-        data-rank="27"
-        data-published="2026-12-13"
-        data-tags="Coding Agents,Agents,Tools,Open Source"
-        data-source="Simon Willison"
-        data-bucket="AI Coding Tools"
-        data-importance="Low"
-        data-search="shot-scraper video, to help agents make videos of their work (Datasette Advent Day 13) Simon Willison AI Coding Tools Low The shot-scraper video command records a website session from a YAML list of actions. The format is designed so coding agents can produce videos showing what they built. A video of the agent&#x27;s work is an easier thing to review than a diff alone. Coding Agents Agents Tools Open Source"
-      >
-        <div class="story-head">
-          <div class="rank">27</div>
-          <div>
-            <div class="story-meta-line">
-              <div class="source">🟣 Simon Willison</div>
-              <div class="bucket">AI Coding Tools</div>
-              <div class="importance importance-low" aria-label="Low importance">
-                <span class="importance-bars" aria-hidden="true"><span></span><span></span><span></span></span>
-                <span>Low</span>
-              </div>
-            </div>
-            <div class="title"><a href="https://simonwillison.net/2026/Dec/13/shot-scraper-video/" target="_blank" rel="noopener">shot-scraper video, to help agents make videos of their work (Datasette Advent Day 13)</a></div>
-          </div>
-        </div>
-        <p class="tldr">The shot-scraper video command records a website session from a YAML list of actions. The format is designed so coding agents can produce videos showing what they built.</p>
-        <p class="why">💡 Why it matters: A video of the agent&#x27;s work is an easier thing to review than a diff alone.</p>
-        <div class="story-footer">
-          <span class="tag">Coding Agents</span>
-          <span class="tag">Agents</span>
-          <span class="tag">Tools</span>
-          <span class="tag">Open Source</span>
-          <a href="https://simonwillison.net/2026/Dec/13/shot-scraper-video/" target="_blank" rel="noopener">Read full story →</a>
-          <span class="date">Dec 13</span>
-        </div>
-      </article>
-      <article
-        class="story-card"
         data-rank="28"
-        data-published="2026-12-07"
-        data-tags="LLMs,Anthropic,Web,Developer Experience"
-        data-source="Simon Willison"
-        data-bucket="AI Engineering"
+        data-published="2026-12-02"
+        data-tags="LLMs,Models,Cloud,APIs"
+        data-source="Mistral AI"
+        data-bucket="Models &amp; Research"
         data-importance="Low"
-        data-search="LLM UI Smells &amp; How to Avoid Them Simon Willison AI Engineering Low Simon Willison highlights Taylor Finley&#x27;s catalog of tell-tale patterns in LLM-designed interfaces, such as ALL CAPS &quot;eyebrows&quot; and gradient-bordered cards. The Gist is built to be pasted into an agent to run an audit pass. A reusable checklist helps teams keep AI-generated front ends from looking generic. LLMs Anthropic Web Developer Experience"
+        data-search="GLM-5.4 is now available on Mistral Cloud, on day zero Mistral AI Models &amp; Research Low Mistral Cloud now offers GLM-5.4 from launch day, with advanced reasoning, image input and a 1M-token context window. It puts a third-party model on the platform alongside Mistral&#x27;s own. It gives Mistral Cloud customers a long-context multimodal reasoning option without leaving the platform. LLMs Models Cloud APIs"
       >
         <div class="story-head">
           <div class="rank">28</div>
           <div>
             <div class="story-meta-line">
-              <div class="source">🟣 Simon Willison</div>
+              <div class="source">🟡 Mistral AI</div>
+              <div class="bucket">Models &amp; Research</div>
+              <div class="importance importance-low" role="img" aria-label="Low importance">
+                <span class="importance-bars" aria-hidden="true"><span></span><span></span><span></span></span>
+                <span>Low</span>
+              </div>
+            </div>
+            <div class="title"><a href="https://mistral.ai/news/glm-5-4/" target="_blank" rel="noopener">GLM-5.4 is now available on Mistral Cloud, on day zero</a></div>
+          </div>
+        </div>
+        <p class="tldr">Mistral Cloud now offers GLM-5.4 from launch day, with advanced reasoning, image input and a 1M-token context window. It puts a third-party model on the platform alongside Mistral&#x27;s own.</p>
+        <p class="why">💡 Why it matters: It gives Mistral Cloud customers a long-context multimodal reasoning option without leaving the platform.</p>
+        <div class="story-footer">
+          <span class="tag">LLMs</span>
+          <span class="tag">Models</span>
+          <span class="tag">Cloud</span>
+          <span class="tag">APIs</span>
+          <a href="https://mistral.ai/news/glm-5-4/" target="_blank" rel="noopener">Read full story →</a>
+          <span class="date">Dec 02</span>
+        </div>
+      </article>
+      <article
+        class="story-card"
+        data-rank="29"
+        data-published="2026-12-01"
+        data-tags="Models,Research,AI"
+        data-source="Mistral AI"
+        data-bucket="Models &amp; Research"
+        data-importance="Low"
+        data-search="Voxtral Transcribe 3: Under the hood Mistral AI Models &amp; Research Low Mistral&#x27;s technical deep dive says Voxtral Transcribe 3 reaches state-of-the-art transcription and diarization across more than 50 languages with fast, realtime output. The post walks through how the model was built. Realtime multilingual speech-to-text with diarization is a core building block for voice agents and meeting tools. Models Research AI"
+      >
+        <div class="story-head">
+          <div class="rank">29</div>
+          <div>
+            <div class="story-meta-line">
+              <div class="source">🟡 Mistral AI</div>
+              <div class="bucket">Models &amp; Research</div>
+              <div class="importance importance-low" role="img" aria-label="Low importance">
+                <span class="importance-bars" aria-hidden="true"><span></span><span></span><span></span></span>
+                <span>Low</span>
+              </div>
+            </div>
+            <div class="title"><a href="https://mistral.ai/news/voxtral-transcribe-3-tech-deep-dive/" target="_blank" rel="noopener">Voxtral Transcribe 3: Under the hood</a></div>
+          </div>
+        </div>
+        <p class="tldr">Mistral&#x27;s technical deep dive says Voxtral Transcribe 3 reaches state-of-the-art transcription and diarization across more than 50 languages with fast, realtime output. The post walks through how the model was built.</p>
+        <p class="why">💡 Why it matters: Realtime multilingual speech-to-text with diarization is a core building block for voice agents and meeting tools.</p>
+        <div class="story-footer">
+          <span class="tag">Models</span>
+          <span class="tag">Research</span>
+          <span class="tag">AI</span>
+          <a href="https://mistral.ai/news/voxtral-transcribe-3-tech-deep-dive/" target="_blank" rel="noopener">Read full story →</a>
+          <span class="date">Dec 01</span>
+        </div>
+      </article>
+      <article
+        class="story-card"
+        data-rank="30"
+        data-published="2026-12-07"
+        data-tags="LLMs,Coding Agents,Web,Developer Experience"
+        data-source="Simon Willison"
+        data-bucket="AI Engineering"
+        data-importance="Low"
+        data-search="LLM UI Smells &amp; How to Avoid Them Simon Willison AI Engineering Low Simon Willison points to Taylor Finley&#x27;s catalog of tells in LLM-generated UI, such as monospace &quot;eyebrow&quot; headings, context leakage in copy, &quot;fingernail&quot; cards and performative marketing copy. The Gist is designed to be pasted into an agent to run an audit pass over your own design. A cheap checklist for stopping AI-built interfaces from all looking and sounding the same. LLMs Coding Agents Web Developer Experience"
+      >
+        <div class="story-head">
+          <div class="rank">30</div>
+          <div>
+            <div class="story-meta-line">
+              <div class="source">🟤 Simon Willison</div>
               <div class="bucket">AI Engineering</div>
-              <div class="importance importance-low" aria-label="Low importance">
+              <div class="importance importance-low" role="img" aria-label="Low importance">
                 <span class="importance-bars" aria-hidden="true"><span></span><span></span><span></span></span>
                 <span>Low</span>
               </div>
@@ -1364,84 +1448,15 @@
             <div class="title"><a href="https://simonwillison.net/2026/Dec/7/llm-ui-smells/" target="_blank" rel="noopener">LLM UI Smells &amp; How to Avoid Them</a></div>
           </div>
         </div>
-        <p class="tldr">Simon Willison highlights Taylor Finley&#x27;s catalog of tell-tale patterns in LLM-designed interfaces, such as ALL CAPS &quot;eyebrows&quot; and gradient-bordered cards. The Gist is built to be pasted into an agent to run an audit pass.</p>
-        <p class="why">💡 Why it matters: A reusable checklist helps teams keep AI-generated front ends from looking generic.</p>
+        <p class="tldr">Simon Willison points to Taylor Finley&#x27;s catalog of tells in LLM-generated UI, such as monospace &quot;eyebrow&quot; headings, context leakage in copy, &quot;fingernail&quot; cards and performative marketing copy. The Gist is designed to be pasted into an agent to run an audit pass over your own design.</p>
+        <p class="why">💡 Why it matters: A cheap checklist for stopping AI-built interfaces from all looking and sounding the same.</p>
         <div class="story-footer">
           <span class="tag">LLMs</span>
-          <span class="tag">Anthropic</span>
+          <span class="tag">Coding Agents</span>
           <span class="tag">Web</span>
           <span class="tag">Developer Experience</span>
           <a href="https://simonwillison.net/2026/Dec/7/llm-ui-smells/" target="_blank" rel="noopener">Read full story →</a>
           <span class="date">Dec 07</span>
-        </div>
-      </article>
-      <article
-        class="story-card"
-        data-rank="29"
-        data-published="2026-12-10"
-        data-tags="Policy,Infrastructure,Security"
-        data-source="TechCrunch"
-        data-bucket="Industry &amp; Policy"
-        data-importance="Medium"
-        data-search="Here is Jensen Huang&#x27;s plan to stop Nvidia chip diversion TechCrunch Industry &amp; Policy Medium Nvidia&#x27;s CEO testified in Congress for the third time this month. TechCrunch outlines his plan to stop Nvidia chips from being diverted. Export and diversion enforcement shapes who can get frontier compute. Policy Infrastructure Security"
-      >
-        <div class="story-head">
-          <div class="rank">29</div>
-          <div>
-            <div class="story-meta-line">
-              <div class="source">🟩 TechCrunch</div>
-              <div class="bucket">Industry &amp; Policy</div>
-              <div class="importance importance-medium" aria-label="Medium importance">
-                <span class="importance-bars" aria-hidden="true"><span></span><span></span><span></span></span>
-                <span>Medium</span>
-              </div>
-            </div>
-            <div class="title"><a href="https://techcrunch.com/2026/12/10/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion/" target="_blank" rel="noopener">Here is Jensen Huang&#x27;s plan to stop Nvidia chip diversion</a></div>
-          </div>
-        </div>
-        <p class="tldr">Nvidia&#x27;s CEO testified in Congress for the third time this month. TechCrunch outlines his plan to stop Nvidia chips from being diverted.</p>
-        <p class="why">💡 Why it matters: Export and diversion enforcement shapes who can get frontier compute.</p>
-        <div class="story-footer">
-          <span class="tag">Policy</span>
-          <span class="tag">Infrastructure</span>
-          <span class="tag">Security</span>
-          <a href="https://techcrunch.com/2026/12/10/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion/" target="_blank" rel="noopener">Read full story →</a>
-          <span class="date">Dec 10</span>
-        </div>
-      </article>
-      <article
-        class="story-card"
-        data-rank="30"
-        data-published="2026-12-09"
-        data-tags="Azure,Microsoft,Databases,AI"
-        data-source="Microsoft Developer"
-        data-bucket="Platform &amp; APIs"
-        data-importance="Low"
-        data-search="Public Preview: PostgreSQL 19 support for the AI extension stack on Azure Database for PostgreSQL Microsoft Developer Platform &amp; APIs Low Azure Database for PostgreSQL Flexible Server adds PostgreSQL 19 support for azure_ai, pg_diskann, Apache AGE and pgvector. The release is in public preview. Teams building vector and graph search on managed Postgres can move to the newest major version. Azure Microsoft Databases AI"
-      >
-        <div class="story-head">
-          <div class="rank">30</div>
-          <div>
-            <div class="story-meta-line">
-              <div class="source">🟦 Microsoft Developer</div>
-              <div class="bucket">Platform &amp; APIs</div>
-              <div class="importance importance-low" aria-label="Low importance">
-                <span class="importance-bars" aria-hidden="true"><span></span><span></span><span></span></span>
-                <span>Low</span>
-              </div>
-            </div>
-            <div class="title"><a href="https://azure.microsoft.com/updates?id=582477" target="_blank" rel="noopener">Public Preview: PostgreSQL 19 support for the AI extension stack on Azure Database for PostgreSQL</a></div>
-          </div>
-        </div>
-        <p class="tldr">Azure Database for PostgreSQL Flexible Server adds PostgreSQL 19 support for azure_ai, pg_diskann, Apache AGE and pgvector. The release is in public preview.</p>
-        <p class="why">💡 Why it matters: Teams building vector and graph search on managed Postgres can move to the newest major version.</p>
-        <div class="story-footer">
-          <span class="tag">Azure</span>
-          <span class="tag">Microsoft</span>
-          <span class="tag">Databases</span>
-          <span class="tag">AI</span>
-          <a href="https://azure.microsoft.com/updates?id=582477" target="_blank" rel="noopener">Read full story →</a>
-          <span class="date">Dec 09</span>
         </div>
       </article>
     </section>
